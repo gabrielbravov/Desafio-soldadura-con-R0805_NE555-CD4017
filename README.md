@@ -226,19 +226,67 @@ Al combinar en una misma orden **3 PCBs sin armar** y **2 PCBs ensambladas**, ex
 
 ---
 
-### 4.3 Conclusiones de Ingeniería de Costos y Economía de Escala
+### 4.3 Estructura de Costos Fijos vs. Variables (Por Qué Escala el Precio)
 
-El desglose revela la estructura típica de manufactura electrónica de bajo volumen:
+La economía de una orden PCBA está gobernada por la relación entre los costos fijos de preparación (*Non-Recurring Engineering*, NRE) y el costo variable de cada tarjeta adicional:
 
-- **Dominancia de los costos fijos de arranque (NRE):**  
-  Sumando `Setup Fee` (`` `$8.24` ``) + `Stencil` (`` `$1.55` ``) + `Extended components fee` (`` `$3.09` ``), los costos fijos del ensamblaje ascienden a **`` `$12.88 USD` ``** —el **`74.3 %`** del total del servicio PCBA— independientemente de cuántas placas se ensamblen en el lote.
-- **Costo marginal variable mínimo por placa adicional:**  
-  Por cada placa armada adicional de **117 piezas SMD**, los costos variables directos suman apenas **`` `~$2.23 USD` ``**:
-  - Componentes: `` `$2.74 ÷ 2 = $1.37 USD` ``
-  - Montaje SMT: `` `$0.86 ÷ 2 = $0.43 USD` ``
-  - Soldadura por reflujo con nitrógeno: `` `$0.86 ÷ 2 = $0.43 USD` `` *(en lotes pequeños este concepto suele tener además un mínimo por orden que se amortiza aún más)*
-- **Efecto de escalar el ensamblaje de 2 a 5 unidades:**  
-  Si en lugar de ensamblar solo 2 unidades se ensamblaran las **5 PCBs completas** del lote, los `` `$12.88 USD` `` fijos se diluirían de `` `$6.44 USD` ``/placa (para 2 un.) a `` `$2.58 USD` ``/placa (para 5 un.). Con ello, el costo de ensamblaje + componentes bajaría a **`` `~$4.81 USD` `` por placa** (`` `$12.88 ÷ 5 + $2.23` ``), reduciendo el costo total en fábrica por unidad armada desde **`` `$9.47 USD` ``** hasta el entorno de **`` `~$4.81–$5.61 USD` ``** (dependiendo del cargo mínimo de reflujo y los tramos de descuento por cantidad en las `500` resistencias de `100 Ω`), lo que representa una caída de ~`41–49 %` en el costo unitario de fábrica.
+$$
+C_{\text{fábrica}}(N) = C_{\text{PCB}}(N) + \frac{C_{\text{fijo, PCBA}}}{N} + C_{\text{comp}}(N) + C_{\text{SMT+Reflujo}}(N)
+$$
+
+A partir de la cotización real (`N = 2` unidades ensambladas):
+
+- **Dominancia de los costos fijos de arranque (`Economic PCBA`):**  
+  Sumando `Setup Fee` (`` `$8.24` ``) + `Stencil` (`` `$1.55` ``) + `Extended components fee` (`` `$3.09` ``), los costos fijos del ensamblaje ascienden a **`` `$12.88 USD` ``** —el **`74.3 %`** del total del servicio PCBA en `2` unidades, equivalente a `` `$6.44 USD` ``/placa— sin importar cuántas tarjetas se monten en la orden.
+- **Costo variable marginal mínimo por placa adicional (`117` piezas SMD, `254` puntos de soldadura):**  
+  En `N = 2`, los costos variables directos promedian **`` `~$2.23 USD` ``/placa**: `` `$1.37 USD` `` en componentes (`$2.74 ÷ 2`), `` `$0.43 USD` `` en montaje SMT (`` `~$0.0017 USD` `` por punto de soldadura) y `` `$0.43 USD` `` en reflujo con nitrógeno.
+- **Lógica aduanera DDP a Chile verificada:**  
+  El ítem `Customs duties & taxes` de la cotización real (`` `$6.20 USD` ``) corresponde exactamente al **`19 %` de IVA sobre el valor CIF** (`(Mercadería $21.34 + Flete $11.27) × 19 % = $6.196 ≈ $6.20 USD`, con `0 %` de arancel bajo el TLC Chile–China).
+- **Dilución inmediata dentro del mismo lote de `5` PCBs:**  
+  Ensamblar las **5 unidades** del lote mínimo diluye los `` `$12.88 USD` `` fijos de `` `$6.44 USD` `` a `` `$2.58 USD` ``/placa, bajando el costo total en fábrica por placa armada desde `` `$9.47 USD` `` hasta **`` `~$5.30 USD` ``** (`-44.1 %`).
+
+---
+
+### 4.4 Simulación de Economía de Escala: de 2 a 1 000 PCBs Ensambladas
+
+Para visualizar cómo caen los costos unitarios al aumentar el volumen de producción de esta placa (`66.55 × 86.61 mm`, `117` componentes SMD), la siguiente proyección modela cuatro efectos reales de tarificación en JLCPCB y LCSC:
+
+1. **Amortización `1/N` del NRE:** el *Setup*, esténcil y carga de carretes *Extended* se reparten entre todo el lote.
+2. **Escalones del laminado PCB:** existe una tarifa promocional (`< 100 × 100 mm`) para `5` y `10` placas (`` `$4.00` `` y `` `$5.00 USD` ``); desde `20` unidades rige el costo estándar de ingeniería + área, y a partir de `100` y `1 000` cae el precio por $\text{m}^2$.
+3. **Descuentos por volumen en LCSC:** al consumir **`100` resistencias `100 Ω` (`C17408`) por tarjeta**, un lote de `10` placas ya alcanza `1 000` resistencias y uno de `100` placas consume **2 carretes completos de `5 000` unidades**, además de activar quiebres de precio (`10+`, `100+`, `1 000+`) en `CD4017BM96` (`C11349`) y `NE555DR` (`C7593`).
+4. **Límite de `Economic PCBA` (`30` placas sueltas) vs. `Standard PCBA` (`50+`):** *Economic PCBA* acepta hasta `30` tarjetas individuales por orden. A partir de `50` tarjetas individuales cambia a *Standard PCBA*, donde el costo fijo de arranque sube a `` `~$39.73 USD` `` (*Setup* `` `~$25.80` `` + *Stencil* `` `~$7.75` `` + `2` alimentadores *Extended* `` `~$6.18` ``).
+
+| Cantidad (`N`) | Modalidad PCBA | PCB / u | Fijo PCBA / u (`%` Fáb.) | Componentes (`117` pzas) / u | SMT + Reflujo / u | **Costo Fábrica / u** | Total Lote Fábrica | **Puesta en Chile DDP / u** *(est.)* | Ahorro Fábrica vs. `N=2` |
+| :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **`2`** *(Real\*)* | `Economic` | `` `$0.80` `` | `` `$6.44` `` (`68.0 %`) | `` `$1.37` `` | `` `$0.86` `` | **`` `$9.47 USD` ``** | `` `$18.94` ``\* | **`` `$17.22 USD` ``**\* | *Base (`0.0 %`)* |
+| **`5`** | `Economic` | `` `$0.80` `` | `` `$2.58` `` (`48.6 %`) | `` `$1.32` `` | `` `$0.60` `` | **`` `$5.30 USD` ``** | `` `$26.48` `` | **`` `$9.04 USD` ``** | **`-44.1 %`** |
+| **`10`** | `Economic` | `` `$0.50` `` | `` `$1.29` `` (`36.2 %`) | `` `$1.25` `` | `` `$0.52` `` | **`` `$3.56 USD` ``** | `` `$35.58` `` | **`` `$5.88 USD` ``** | **`-62.4 %`** |
+| **`20`** | `Economic` | `` `$0.83` `` | `` `$0.64` `` (`20.6 %`) | `` `$1.18` `` | `` `$0.47` `` | **`` `$3.12 USD` ``** | `` `$62.48` `` | **`` `$4.82 USD` ``** | **`-67.0 %`** |
+| **`30`** | `Economic` *(Tope)* | `` `$0.72` `` | `` `$0.43` `` (`15.7 %`) | `` `$1.12` `` | `` `$0.46` `` | **`` `$2.73 USD` ``** | `` `$81.78` `` | **`` `$4.16 USD` ``** | **`-71.2 %`** |
+| **`50`** | `Standard`\*\* | `` `$0.63` `` | `` `$0.79` `` (`27.4 %`) | `` `$1.05` `` | `` `$0.43` `` | **`` `$2.90 USD` ``**\*\* | `` `$145.03` `` | **`` `$4.19 USD` ``** | **`-69.4 %`** |
+| **`100`** | `Standard` | `` `$0.54` `` | `` `$0.40` `` (`17.4 %`) | `` `$0.94` `` | `` `$0.41` `` | **`` `$2.29 USD` ``** | `` `$228.73` `` | **`` `$3.29 USD` ``** | **`-75.8 %`** |
+| **`1 000`** | `Standard` | `` `$0.36` `` | `` `$0.04` `` (`2.6 %`) | `` `$0.76` `` | `` `$0.36` `` | **`` `$1.52 USD` ``** | `` `$1,519.73` `` | **`` `$2.12 USD` ``** | **`-84.0 %`** |
+
+> [!NOTE]
+> - **\* Orden real (`N = 2`):** se fabricó el mínimo de `5` PCBs (`` `$4.00 USD` ``, quedando `3` placas desnudas por `` `$2.40 USD` ``). La fila muestra los `` `$18.94 USD` `` de fábrica imputables a las `2` tarjetas ensambladas y su valor nacionalizado prorrateado de la Sección 4.2 (`` `$17.22 USD` ``). Para `N ≥ 5`, la columna *Puesta en Chile DDP / u* proyecta flete escalado por peso (`~45 g`/PCB) + `19 %` de IVA sobre `(Fábrica + Flete)`.
+> - **\*\* Salto de `30 → 50` placas y optimización por panelizado:** al superar `30` tarjetas individuales entra *Standard PCBA* (`` `~$39.73 USD` `` de NRE fijo). Sin embargo, si se **paneliza** el diseño en matriz `2 × 2` (`133.1 × 173.2 mm < 250 × 250 mm`), `13` paneles entregan **`52` placas** permaneciendo dentro de *Economic PCBA* y reduciendo el costo de fábrica a **`` `~$2.38 USD` ``/placa**.
+
+```mermaid
+xychart-beta
+    title "Curva de Economia de Escala: Costo Unitario por PCB Armada (USD)"
+    x-axis "Tamano del lote ensamblado (unidades)" ["2 (Real)", "5", "10", "20", "30", "50*", "100", "1000"]
+    y-axis "Costo por unidad (USD)" 0 --> 18
+    bar [9.47, 5.30, 3.56, 3.12, 2.73, 2.90, 2.29, 1.52]
+    line [17.22, 9.04, 5.88, 4.82, 4.16, 4.19, 3.29, 2.12]
+```
+*(**Barras:** costo unitario en fábrica Ex-Works. **Línea:** costo unitario estimado puesto en Chile con flete + `19 %` IVA DDP).*
+
+#### Lecturas Clave por Tramo de Escala
+
+- **Lote de `10` unidades (Punto dulce para docencia y talleres):** aprovecha al límite la tarifa promocional de `10` PCBs `< 100 × 100 mm` (`` `$5.00 USD` `` → `` `$0.50 USD` ``/PCB), alcanza las `1 000` resistencias `100 Ω` y divide por `5` el impacto del *Setup* PCBA respecto a `N = 2`. El costo en fábrica cae **`62.4 %`** (de `` `$9.47` `` a **`` `~$3.56 USD` ``/u**) y puesto en Chile baja de `` `$17.22` `` a **`` `~$5.88 USD` ``/u** (`-65.9 %`).
+- **Lotes de `20` y `30` unidades (Fin de la promo PCB y techo de *Economic PCBA*):** en `20` unidades termina el subsidio de laminado (`$0.50 → $0.83 USD`/PCB), por lo que el ahorro unitario se modera; aun así, en `30` placas (tope para placas individuales en *Economic PCBA*), los costos fijos ya pesan apenas `` `$0.43 USD` ``/placa (`15.7 %`) y el costo de fábrica llega a **`` `~$2.73 USD` ``/u**.
+- **Lote de `50` unidades (La "joroba" de *Standard PCBA*):** ilustra un fenómeno contraintuitivo real: pasar de `30` a `50` placas sueltas **sube** ligeramente el costo unitario en fábrica (`` `~$2.73 → ~$2.90 USD` ``) porque el NRE fijo casi se triplica al entrar a *Standard PCBA*. El remedio DFM es el **panelizado `2 × 2` con *V-Cut* o *mouse-bites*** (`52` placas en `13` paneles), manteniendo *Economic PCBA* a **`` `~$2.38 USD` ``/u**.
+- **Lotes de `100` y `1 000` unidades (Carretes industriales y desaparición del NRE):** en `100` placas se compran `10 000` resistencias `100 Ω` (`2` carretes completos) y `CD4017BM96` baja al tramo `100+` (`` `~$0.51 USD` ``), alcanzando **`` `~$2.29 USD` ``/u** en fábrica. A escala de **`1 000` unidades** (`117 000` componentes montados y `254 000` soldaduras), el costo fijo NRE se vuelve despreciable (**`` `$0.04 USD` ``/placa**, `2.6 %`), el BOM completo de `117` piezas cuesta solo **`` `~$0.76 USD` ``** (`` `$0.0065 USD` `` promedio por pieza) y cada placa ensamblada termina costando **`` `~$1.52 USD` `` en fábrica (`-84.0 %`)** o **`` `~$2.12 USD` `` puesta en Chile (`-87.7 %`)**.
 
 ---
 
