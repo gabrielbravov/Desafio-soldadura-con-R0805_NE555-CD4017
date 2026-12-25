@@ -1,0 +1,287 @@
+<mxfile host="app.diagrams.net" modified="2026-12-25T01:55:00.000Z" agent="Antigravity" version="24.0.0" type="device">
+  <diagram id="retorno-emc-gp001-rp001" name="Corrientes de Retorno EMC">
+    <mxGraphModel dx="1300" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="660" background="#ffffff" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <!-- Title Banner -->
+        <mxCell id="title" value="&lt;b style=&quot;font-size:18px;&quot;&gt;Corrientes de Retorno en PCB de 2 Capas: GP-001 y RP-001&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;color:#cbd5e1;&quot;&gt;Por qué los cortes del plano GND y las vías sin stitching aumentan el área del lazo y las emisiones EMI&lt;/span&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#0f172a;strokeColor=none;fontColor=#ffffff;fontFamily=Helvetica;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="30" y="20" width="1140" height="58" as="geometry" />
+        </mxCell>
+
+        <!-- ==================== LEFT PANEL: GP-001 ==================== -->
+        <mxCell id="p_left" value="" style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;fillColor=#f8fafc;strokeColor=#cbd5e1;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="30" y="96" width="555" height="540" as="geometry" />
+        </mxCell>
+
+        <mxCell id="p_left_hdr" value="&lt;b style=&quot;font-size:14px;&quot;&gt;GP-001: Señal cruza un corte en el plano GND&lt;/b&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#1e3a8a;strokeColor=none;fontColor=#ffffff;fontFamily=Helvetica;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="48" y="112" width="519" height="36" as="geometry" />
+        </mxCell>
+
+        <mxCell id="p_left_sub" value="Vista superior (PCB 2 capas) — El retorno busca mínima inductancia pero debe rodear la ranura" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=11.5;fontColor=#475569;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="48" y="152" width="519" height="22" as="geometry" />
+        </mxCell>
+
+        <!-- PCB Board Area (FR-4) -->
+        <mxCell id="board_gp" value="" style="rounded=1;arcSize=5;whiteSpace=wrap;html=1;fillColor=#fefce8;strokeColor=#ca8a04;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="55" y="180" width="505" height="286" as="geometry" />
+        </mxCell>
+
+        <!-- GND Copper Pour (Left + Right + Bottom Bridge) -->
+        <mxCell id="gnd_l" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dbeafe;strokeColor=#3b82f6;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="72" y="196" width="206" height="254" as="geometry" />
+        </mxCell>
+        <mxCell id="gnd_r" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dbeafe;strokeColor=#3b82f6;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="336" y="196" width="206" height="254" as="geometry" />
+        </mxCell>
+        <!-- Bottom bridge uniting the two GND halves -->
+        <mxCell id="gnd_b" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dbeafe;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="276" y="392" width="62" height="57" as="geometry" />
+        </mxCell>
+        <!-- Slot bottom border line -->
+        <mxCell id="slot_bot" value="" style="endArrow=none;html=1;strokeColor=#3b82f6;strokeWidth=1.5;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="278" y="392" as="sourcePoint" />
+            <mxPoint x="336" y="392" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <!-- Bottom outer border closing bridge -->
+        <mxCell id="bridge_bot" value="" style="endArrow=none;html=1;strokeColor=#3b82f6;strokeWidth=1.5;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="278" y="450" as="sourcePoint" />
+            <mxPoint x="336" y="450" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+
+        <!-- GND Labels -->
+        <mxCell id="gnd_lbl_l" value="&lt;b&gt;Plano GND (B.Cu)&lt;/b&gt;" style="text;html=1;align=left;verticalAlign=top;fontSize=11;fontColor=#1d4ed8;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="80" y="202" width="120" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="gnd_lbl_r" value="&lt;b&gt;Plano GND (B.Cu)&lt;/b&gt;" style="text;html=1;align=right;verticalAlign=top;fontSize=11;fontColor=#1d4ed8;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="415" y="202" width="120" height="20" as="geometry" />
+        </mxCell>
+
+        <!-- Slot Label -->
+        <mxCell id="slot_lbl" value="&lt;b style=&quot;color:#92400e;&quot;&gt;Corte / pista&lt;br&gt;en B.Cu&lt;/b&gt;" style="rounded=1;arcSize=15;whiteSpace=wrap;html=1;fillColor=#fef3c7;strokeColor=#d97706;strokeWidth=1;fontSize=10;fontFamily=Helvetica;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="268" y="202" width="78" height="30" as="geometry" />
+        </mxCell>
+
+        <!-- Bottom left return current box clean position inside loop -->
+        <mxCell id="loop_gp" value="&lt;b style=&quot;color:#991b1b;font-size:11.5px;&quot;&gt;Área de lazo grande&lt;br&gt;→ Antena EMI (↑ L)&lt;/b&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#fecaca;fillOpacity=55;strokeColor=#ef4444;strokeWidth=1.5;dashed=1;fontFamily=Helvetica;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="128" y="276" width="358" height="146" as="geometry" />
+        </mxCell>
+
+        <!-- Driver & Load boxes -->
+        <mxCell id="drv_u2" value="&lt;b&gt;Driver&lt;/b&gt;&lt;br&gt;(U2)" style="rounded=1;arcSize=15;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#1e293b;strokeWidth=2;fontSize=11.5;fontColor=#0f172a;fontFamily=Helvetica;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="86" y="248" width="76" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="ld_led" value="&lt;b&gt;Carga&lt;/b&gt;&lt;br&gt;(LED)" style="rounded=1;arcSize=15;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#1e293b;strokeWidth=2;fontSize=11.5;fontColor=#0f172a;fontFamily=Helvetica;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="452" y="248" width="76" height="44" as="geometry" />
+        </mxCell>
+
+        <!-- Red Signal Trace (F.Cu) crossing slot -->
+        <mxCell id="sig_gp" value="" style="endArrow=block;endFill=1;html=1;strokeColor=#dc2626;strokeWidth=4;" edge="1" parent="1" source="drv_u2" target="ld_led">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sig_gp_lbl" value="&lt;b style=&quot;color:#dc2626;&quot;&gt;Pista de señal en F.Cu (ida)&lt;/b&gt;" style="rounded=1;arcSize=20;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#fca5a5;strokeWidth=1;fontSize=11;fontFamily=Helvetica;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="218" y="240" width="178" height="22" as="geometry" />
+        </mxCell>
+
+        <!-- Orange Dashed Return Current Arrow detouring below slot -->
+        <mxCell id="ret_gp" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#ea580c;strokeWidth=3;dashed=1;endArrow=block;endFill=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="ld_led" target="drv_u2">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="490" y="426" />
+              <mxPoint x="124" y="426" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ret_gp_lbl" value="&lt;b style=&quot;color:#c2410c;&quot;&gt;← Corriente de retorno en B.Cu (obligada a rodear)&lt;/b&gt;" style="rounded=1;arcSize=20;whiteSpace=wrap;html=1;fillColor=#fff7ed;strokeColor=#fdba74;strokeWidth=1;fontSize=10.5;fontFamily=Helvetica;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="155" y="414" width="304" height="23" as="geometry" />
+        </mxCell>
+
+        <!-- Legend GP-001 -->
+        <mxCell id="leg_gp" value="&lt;span style=&quot;color:#dc2626;&quot;&gt;&lt;b&gt;━━&lt;/b&gt;&lt;/span&gt; Señal (F.Cu) &amp;nbsp;&amp;nbsp; &lt;span style=&quot;color:#ea580c;&quot;&gt;&lt;b&gt;┅┅&lt;/b&gt;&lt;/span&gt; Retorno GND (B.Cu) &amp;nbsp;&amp;nbsp; &lt;span style=&quot;color:#3b82f6;&quot;&gt;&lt;b&gt;■&lt;/b&gt;&lt;/span&gt; Cobre GND &amp;nbsp;&amp;nbsp; &lt;span style=&quot;color:#ca8a04;&quot;&gt;&lt;b&gt;■&lt;/b&gt;&lt;/span&gt; Sustrato FR-4" style="rounded=1;arcSize=15;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#e2e8f0;strokeWidth=1;fontSize=10.5;fontColor=#334155;fontFamily=Helvetica;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="55" y="476" width="505" height="28" as="geometry" />
+        </mxCell>
+
+        <!-- Takeaway GP-001 -->
+        <mxCell id="tk_gp" value="&lt;b style=&quot;font-size:12.5px;color:#065f46;&quot;&gt;Solución recomendada&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:11.5px;color:#064e3b;&quot;&gt;Mantener &lt;b&gt;B.Cu (GND)&lt;/b&gt; continuo sin cortes largos bajo señales. Si es inevitable cruzar pistas, usa puentes cortos en B.Cu o añade un capacitor puente.&lt;/span&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#d1fae5;strokeColor=#059669;strokeWidth=2;fontFamily=Helvetica;align=left;verticalAlign=middle;spacingLeft=14;spacingRight=12;" vertex="1" parent="1">
+          <mxGeometry x="48" y="518" width="519" height="96" as="geometry" />
+        </mxCell>
+
+        <!-- ==================== RIGHT PANEL: RP-001 ==================== -->
+        <mxCell id="p_right" value="" style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;fillColor=#f8fafc;strokeColor=#cbd5e1;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="615" y="96" width="555" height="540" as="geometry" />
+        </mxCell>
+
+        <mxCell id="p_right_hdr" value="&lt;b style=&quot;font-size:14px;&quot;&gt;RP-001: Cambio de capa sin Stitching Via cercana&lt;/b&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#1e3a8a;strokeColor=none;fontColor=#ffffff;fontFamily=Helvetica;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="633" y="112" width="519" height="36" as="geometry" />
+        </mxCell>
+
+        <!-- Sub-block A: BAD -->
+        <mxCell id="rp_bad_box" value="" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#fef2f2;strokeColor=#fca5a5;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="633" y="160" width="519" height="170" as="geometry" />
+        </mxCell>
+        <mxCell id="rp_bad_tag" value="&lt;b style=&quot;color:#991b1b;font-size:11.5px;&quot;&gt;✖  SIN stitching via cercana (&amp;gt; 1 mm)&lt;/b&gt;" style="rounded=1;arcSize=20;whiteSpace=wrap;html=1;fillColor=#fee2e2;strokeColor=#dc2626;strokeWidth=1;fontFamily=Helvetica;align=left;verticalAlign=middle;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="645" y="167" width="248" height="22" as="geometry" />
+        </mxCell>
+
+        <!-- FR-4 Cross-section BAD -->
+        <mxCell id="fr4_bad" value="FR-4 (1.6 mm)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fef3c7;strokeColor=#d97706;strokeWidth=1;fontSize=10;fontColor=#92400e;fontFamily=Helvetica;align=right;verticalAlign=middle;spacingRight=8;" vertex="1" parent="1">
+          <mxGeometry x="660" y="218" width="470" height="62" as="geometry" />
+        </mxCell>
+        <!-- Layer labels BAD -->
+        <mxCell id="lbl_fcu_bad" value="&lt;b&gt;F.Cu&lt;/b&gt;" style="text;html=1;fontSize=10;fontColor=#334155;fontFamily=Helvetica;align=left;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="634" y="200" width="35" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="lbl_bcu_bad" value="&lt;b&gt;B.Cu&lt;/b&gt;" style="text;html=1;fontSize=10;fontColor=#334155;fontFamily=Helvetica;align=left;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="634" y="280" width="35" height="18" as="geometry" />
+        </mxCell>
+
+        <!-- Copper reference planes BAD -->
+        <mxCell id="gnd_f_bad" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#93c5fd;strokeColor=#2563eb;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="815" y="210" width="315" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="gnd_b_bad" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#93c5fd;strokeColor=#2563eb;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="660" y="280" width="160" height="8" as="geometry" />
+        </mxCell>
+
+        <!-- Shaded bad loop -->
+        <mxCell id="loop_bad" value="&lt;b style=&quot;color:#991b1b;font-size:10.5px;&quot;&gt;Lazo inductivo grande&lt;br&gt;(↑ Inductancia, ↑ EMI)&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fecaca;fillOpacity=60;strokeColor=#ef4444;strokeWidth=1;dashed=1;fontFamily=Helvetica;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="765" y="220" width="275" height="58" as="geometry" />
+        </mxCell>
+
+        <!-- Signal path BAD (F.Cu -> via -> B.Cu) -->
+        <mxCell id="sig_bad_top" value="" style="endArrow=none;html=1;strokeColor=#dc2626;strokeWidth=4;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="665" y="213" as="sourcePoint" />
+            <mxPoint x="760" y="213" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="via_sig_bad" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dc2626;strokeColor=#991b1b;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="755" y="208" width="10" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="sig_bad_bot" value="" style="endArrow=block;endFill=1;html=1;strokeColor=#dc2626;strokeWidth=4;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="760" y="285" as="sourcePoint" />
+            <mxPoint x="1080" y="285" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+
+        <!-- Distant GND Stitching Via BAD -->
+        <mxCell id="via_gnd_bad" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#2563eb;strokeColor=#1e3a8a;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="1038" y="208" width="10" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="lbl_vsig_bad" value="&lt;b style=&quot;color:#991b1b;&quot;&gt;Vía de señal&lt;/b&gt;" style="text;html=1;fontSize=10;fontFamily=Helvetica;align=center;" vertex="1" parent="1">
+          <mxGeometry x="716" y="294" width="88" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="lbl_vgnd_bad" value="&lt;b style=&quot;color:#1e40af;&quot;&gt;Vía GND lejana&lt;/b&gt;" style="text;html=1;fontSize=10;fontFamily=Helvetica;align=center;" vertex="1" parent="1">
+          <mxGeometry x="995" y="294" width="96" height="18" as="geometry" />
+        </mxCell>
+
+        <!-- Distance indicator BAD -->
+        <mxCell id="dist_bad" value="" style="endArrow=classic;startArrow=classic;html=1;strokeColor=#991b1b;strokeWidth=1.5;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="765" y="317" as="sourcePoint" />
+            <mxPoint x="1038" y="317" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dist_bad_lbl" value="&lt;b style=&quot;color:#991b1b;font-size:10px;&quot;&gt;&amp;gt; 1 mm (lejos)&lt;/b&gt;" style="rounded=1;arcSize=20;whiteSpace=wrap;html=1;fillColor=#fef2f2;strokeColor=none;fontFamily=Helvetica;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="855" y="308" width="94" height="18" as="geometry" />
+        </mxCell>
+
+        <!-- Return current arrow BAD -->
+        <mxCell id="ret_bad" value="" style="endArrow=block;endFill=1;html=1;strokeColor=#ea580c;strokeWidth=2.5;dashed=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1036" y="203" as="sourcePoint" />
+            <mxPoint x="820" y="203" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ret_bad_lbl" value="&lt;b style=&quot;color:#c2410c;font-size:10px;&quot;&gt;← Retorno desviado por vía lejana&lt;/b&gt;" style="text;html=1;fontFamily=Helvetica;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="904" y="174" width="210" height="18" as="geometry" />
+        </mxCell>
+
+        <!-- Sub-block B: GOOD -->
+        <mxCell id="rp_ok_box" value="" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#f0fdf4;strokeColor=#86efac;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="633" y="340" width="519" height="166" as="geometry" />
+        </mxCell>
+        <mxCell id="rp_ok_tag" value="&lt;b style=&quot;color:#065f46;font-size:11.5px;&quot;&gt;✔  CON stitching via adyacente (&amp;lt; 1 mm)&lt;/b&gt;" style="rounded=1;arcSize=20;whiteSpace=wrap;html=1;fillColor=#d1fae5;strokeColor=#059669;strokeWidth=1;fontFamily=Helvetica;align=left;verticalAlign=middle;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="647" y="350" width="275" height="24" as="geometry" />
+        </mxCell>
+
+        <!-- FR-4 Cross-section GOOD -->
+        <mxCell id="fr4_ok" value="FR-4 (1.6 mm)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fef3c7;strokeColor=#d97706;strokeWidth=1;fontSize=10;fontColor=#92400e;fontFamily=Helvetica;align=right;verticalAlign=middle;spacingRight=8;" vertex="1" parent="1">
+          <mxGeometry x="660" y="396" width="470" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="lbl_fcu_ok" value="&lt;b&gt;F.Cu&lt;/b&gt;" style="text;html=1;fontSize=10;fontColor=#334155;fontFamily=Helvetica;align=left;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="634" y="378" width="35" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="lbl_bcu_ok" value="&lt;b&gt;B.Cu&lt;/b&gt;" style="text;html=1;fontSize=10;fontColor=#334155;fontFamily=Helvetica;align=left;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="634" y="458" width="35" height="18" as="geometry" />
+        </mxCell>
+
+        <!-- Copper reference planes GOOD -->
+        <mxCell id="gnd_f_ok" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#93c5fd;strokeColor=#2563eb;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="804" y="388" width="326" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="gnd_b_ok" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#93c5fd;strokeColor=#2563eb;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="660" y="458" width="160" height="8" as="geometry" />
+        </mxCell>
+
+        <!-- Tight green loop -->
+        <mxCell id="loop_ok" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#bbf7d0;fillOpacity=80;strokeColor=#059669;strokeWidth=1.5;dashed=1;" vertex="1" parent="1">
+          <mxGeometry x="765" y="398" width="44" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="loop_ok_note" value="&lt;b style=&quot;color:#065f46;font-size:11px;&quot;&gt;← Lazo mínimo&lt;br&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;(↓ L, ↓ EMI)&lt;/b&gt;" style="text;html=1;fontFamily=Helvetica;align=left;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="832" y="408" width="120" height="36" as="geometry" />
+        </mxCell>
+
+        <!-- Signal path GOOD -->
+        <mxCell id="sig_ok_top" value="" style="endArrow=none;html=1;strokeColor=#dc2626;strokeWidth=4;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="665" y="391" as="sourcePoint" />
+            <mxPoint x="760" y="391" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="via_sig_ok" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dc2626;strokeColor=#991b1b;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="755" y="386" width="10" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="sig_ok_bot" value="" style="endArrow=block;endFill=1;html=1;strokeColor=#dc2626;strokeWidth=4;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="760" y="463" as="sourcePoint" />
+            <mxPoint x="1080" y="463" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+
+        <!-- Adjacent Stitching Via GOOD -->
+        <mxCell id="via_gnd_ok" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#059669;strokeColor=#065f46;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="808" y="386" width="10" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="lbl_vsig_ok" value="&lt;b style=&quot;color:#991b1b;&quot;&gt;Vía señal&lt;/b&gt;" style="text;html=1;fontSize=10;fontFamily=Helvetica;align=center;" vertex="1" parent="1">
+          <mxGeometry x="716" y="472" width="76" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="lbl_vgnd_ok" value="&lt;b style=&quot;color:#065f46;&quot;&gt;Stitching Via GND (&amp;lt; 1 mm)&lt;/b&gt;" style="text;html=1;fontSize=10;fontFamily=Helvetica;align=left;" vertex="1" parent="1">
+          <mxGeometry x="808" y="472" width="180" height="18" as="geometry" />
+        </mxCell>
+
+        <!-- Return current arrow GOOD -->
+        <mxCell id="ret_ok" value="" style="endArrow=block;endFill=1;html=1;strokeColor=#059669;strokeWidth=2.5;dashed=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="860" y="383" as="sourcePoint" />
+            <mxPoint x="800" y="383" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ret_ok_lbl" value="&lt;b style=&quot;color:#065f46;font-size:9.5px;&quot;&gt;Retorno inmediato junto a la señal&lt;/b&gt;" style="text;html=1;fontFamily=Helvetica;align=left;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="868" y="370" width="210" height="16" as="geometry" />
+        </mxCell>
+
+        <!-- Takeaway RP-001 -->
+        <mxCell id="tk_rp" value="&lt;b style=&quot;font-size:12.5px;color:#0f766e;&quot;&gt;¿Cuándo importa realmente?&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:11.5px;color:#134e4a;&quot;&gt;En esta placa (&lt;b&gt;11.6 Hz&lt;/b&gt;, t&lt;sub&gt;r&lt;/sub&gt; ≈ 100 ns, ~1.5 mA) es &lt;b&gt;bajo riesgo&lt;/b&gt;. En sistemas embebidos rápidos (&lt;b&gt;SPI, USB, relojes, MCUs, Buck/Boost&lt;/b&gt;) sí es crítico — o usa stackup de &lt;b&gt;4 capas&lt;/b&gt;.&lt;/span&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#ccfbf1;strokeColor=#0d9488;strokeWidth=2;fontFamily=Helvetica;align=left;verticalAlign=middle;spacingLeft=14;spacingRight=12;" vertex="1" parent="1">
+          <mxGeometry x="633" y="518" width="519" height="96" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

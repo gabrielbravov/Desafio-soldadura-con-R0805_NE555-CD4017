@@ -1,0 +1,192 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-25T07:50:05",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "PTH inside courtyard",
+            "key": "pth_inside_courtyard"
+        },
+        {
+            "description": "NPTH inside courtyard",
+            "key": "npth_inside_courtyard"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.9",
+    "schematic_parity": [
+        {
+            "description": "Duplicate footprints",
+            "items": [
+                {
+                    "description": "Footprint REF**",
+                    "pos": {
+                        "x": 172.72,
+                        "y": 106.426
+                    },
+                    "uuid": "ea9c2575-a8b2-4916-9f94-2a38bc09a95c"
+                },
+                {
+                    "description": "Footprint REF**",
+                    "pos": {
+                        "x": 150.622,
+                        "y": 54.864
+                    },
+                    "uuid": "0627df1a-13c7-478f-9096-8a1a56beb084"
+                }
+            ],
+            "severity": "warning",
+            "type": "duplicate_footprints"
+        },
+        {
+            "description": "Extra footprint",
+            "items": [
+                {
+                    "description": "Footprint REF**",
+                    "pos": {
+                        "x": 150.622,
+                        "y": 54.864
+                    },
+                    "uuid": "0627df1a-13c7-478f-9096-8a1a56beb084"
+                }
+            ],
+            "severity": "warning",
+            "type": "extra_footprint"
+        },
+        {
+            "description": "Extra footprint",
+            "items": [
+                {
+                    "description": "Footprint REF**",
+                    "pos": {
+                        "x": 172.72,
+                        "y": 106.426
+                    },
+                    "uuid": "ea9c2575-a8b2-4916-9f94-2a38bc09a95c"
+                }
+            ],
+            "severity": "warning",
+            "type": "extra_footprint"
+        }
+    ],
+    "source": "Desafio soldadura con R0805_NE555+CD4017.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Reference field of C1",
+                    "pos": {
+                        "x": 144.45,
+                        "y": 91.68
+                    },
+                    "uuid": "2be89800-7892-4276-9770-9979287036c0"
+                },
+                {
+                    "description": "Reference field of U1",
+                    "pos": {
+                        "x": 143.95,
+                        "y": 92.6
+                    },
+                    "uuid": "9aa5a25c-8c0f-4ece-8b14-59366c4e0c2a"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Reference field of R103",
+                    "pos": {
+                        "x": 149.95,
+                        "y": 101.65
+                    },
+                    "uuid": "9c0dab62-3bef-4993-85a5-4b4ae85aad21"
+                },
+                {
+                    "description": "Reference field of C2",
+                    "pos": {
+                        "x": 149.95,
+                        "y": 102.32
+                    },
+                    "uuid": "ac6745a6-2b84-46da-a6b9-8b50893fe99f"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Polygon of kibuzzard-62FACC93 on F.Silkscreen",
+                    "pos": {
+                        "x": 220.671231,
+                        "y": 62.040029
+                    },
+                    "uuid": "38efd55d-bd01-431d-8c3a-aaa20bd8966c"
+                },
+                {
+                    "description": "Reference field of D1",
+                    "pos": {
+                        "x": 221.996,
+                        "y": 61.848
+                    },
+                    "uuid": "aa458eed-613c-4d2e-bdad-40946f991514"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Reference field of D4",
+                    "pos": {
+                        "x": 221.996,
+                        "y": 77.85
+                    },
+                    "uuid": "d073b149-04a4-4bc1-95c4-d2976888746d"
+                },
+                {
+                    "description": "Segment of D4 on F.Silkscreen",
+                    "pos": {
+                        "x": 220.996,
+                        "y": 77.16
+                    },
+                    "uuid": "f1d4dc6f-56cc-4902-94cd-31a1871212c7"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        }
+    ]
+}

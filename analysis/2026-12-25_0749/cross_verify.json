@@ -1,0 +1,38 @@
+{
+  "cross_verify_version": 1,
+  "schematic_file": "",
+  "pcb_file": "",
+  "component_matching": {
+    "schematic_count": 122,
+    "pcb_count": 125,
+    "matched": 122,
+    "orphans": [
+      {
+        "ref": "REF**",
+        "pcb_value": "KiCad-Logo2_12mm_SilkScreen",
+        "status": "fail",
+        "message": "REF** in PCB but not in schematic (stale placement?)"
+      }
+    ],
+    "missing": [],
+    "value_mismatches": [],
+    "reference_mismatches": [],
+    "dnp_conflicts": []
+  },
+  "decoupling_placement": [
+    {
+      "ic_ref": "U1",
+      "cap_ref": "C1",
+      "cap_value": "1uF",
+      "distance_mm": 4.22,
+      "status": "pass"
+    }
+  ],
+  "summary": {
+    "total_checks": 2,
+    "pass": 1,
+    "warning": 0,
+    "fail": 1,
+    "info": 0
+  }
+}

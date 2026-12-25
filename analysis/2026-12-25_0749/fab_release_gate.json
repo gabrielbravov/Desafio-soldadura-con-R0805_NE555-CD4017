@@ -1,0 +1,148 @@
+{
+  "gate_version": "1.0",
+  "overall_status": "FAIL",
+  "summary": {
+    "total_checks": 12,
+    "pass": 8,
+    "warn": 2,
+    "fail": 1,
+    "skip": 1
+  },
+  "checks": [
+    {
+      "category": "routing",
+      "check_id": "routing_completeness",
+      "status": "pass",
+      "message": "All nets routed (118/118)",
+      "details": null
+    },
+    {
+      "category": "bom",
+      "check_id": "mpn_coverage",
+      "status": "fail",
+      "message": "117 component(s) missing MPN",
+      "details": {
+        "missing_mpn": [
+          "C1",
+          "C2",
+          "D1",
+          "D10",
+          "D2",
+          "D3",
+          "D4",
+          "D5",
+          "D6",
+          "D7",
+          "D8",
+          "D9",
+          "R1",
+          "R10",
+          "R100",
+          "R101",
+          "R102",
+          "R103",
+          "R11",
+          "R12"
+        ],
+        "coverage": "0/117"
+      }
+    },
+    {
+      "category": "bom",
+      "check_id": "footprint_assignment",
+      "status": "pass",
+      "message": "All components have footprints assigned",
+      "details": null
+    },
+    {
+      "category": "dfm",
+      "check_id": "fab_capability",
+      "status": "pass",
+      "message": "Design within standard fab capability",
+      "details": null
+    },
+    {
+      "category": "documentation",
+      "check_id": "revision_marking",
+      "status": "pass",
+      "message": "Revision marking found",
+      "details": null
+    },
+    {
+      "category": "documentation",
+      "check_id": "board_name",
+      "status": "pass",
+      "message": "Board name found on silkscreen",
+      "details": null
+    },
+    {
+      "category": "consistency",
+      "check_id": "component_count",
+      "status": "warn",
+      "message": "Small component count gap: schematic 122 vs PCB 123 footprints; 2 board-only and 1 DNP not counted (diff 1)",
+      "details": {
+        "schematic_placeable": 122,
+        "pcb_footprints": 123,
+        "difference": 1
+      }
+    },
+    {
+      "category": "consistency",
+      "check_id": "net_count",
+      "status": "pass",
+      "message": "Net counts match (118)",
+      "details": null
+    },
+    {
+      "category": "gerbers",
+      "check_id": "layer_completeness",
+      "status": "pass",
+      "message": "All expected layers present",
+      "details": null
+    },
+    {
+      "category": "gerbers",
+      "check_id": "layer_alignment",
+      "status": "pass",
+      "message": "Layer coordinate ranges consistent",
+      "details": null
+    },
+    {
+      "category": "thermal",
+      "check_id": "thermal_risk",
+      "status": "skip",
+      "message": "Thermal not scored: No components had quantifiable power dissipation data (missing MPNs or no datasheet extraction cache)",
+      "details": null
+    },
+    {
+      "category": "emc",
+      "check_id": "emc_risk",
+      "status": "warn",
+      "message": "EMC score 70.0/100 \u2014 5 error finding(s) (advisory)",
+      "details": {
+        "emc_risk_score": 70.0,
+        "error_count": 5
+      }
+    }
+  ],
+  "elapsed_s": 0.0,
+  "trust_posture": {
+    "trust_level": "low",
+    "total_findings": 48,
+    "by_confidence": {
+      "deterministic": 37,
+      "heuristic": 11,
+      "datasheet_backed": 0
+    },
+    "provenance_coverage_pct": 27.5,
+    "per_analyzer": {
+      "schematic": "high",
+      "pcb": "high",
+      "thermal": "high",
+      "emc": "low"
+    },
+    "evidence_blockers": [
+      "Low MPN coverage (0%)"
+    ]
+  }
+}

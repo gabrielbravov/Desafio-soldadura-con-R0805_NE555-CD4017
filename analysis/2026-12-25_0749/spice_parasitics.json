@@ -1,0 +1,92 @@
+{
+  "analyzer_type": "spice",
+  "schema_version": "1.4.0",
+  "summary": {
+    "total": 2,
+    "total_findings": 0,
+    "pass": 2,
+    "warn": 0,
+    "fail": 0,
+    "skip": 0,
+    "info": 0,
+    "by_severity": {
+      "error": 0,
+      "warning": 0,
+      "info": 2
+    }
+  },
+  "findings": [],
+  "simulation_results": [
+    {
+      "subcircuit_type": "rc_filter",
+      "components": [
+        "R103",
+        "C2"
+      ],
+      "filter_type": "low-pass",
+      "expected": {
+        "cutoff_hz": 3.12,
+        "type": "low-pass"
+      },
+      "simulated": {
+        "cutoff_hz": 3.11328,
+        "phase_at_fc_deg": -44.93
+      },
+      "delta": {
+        "fc_error_pct": 0.24
+      },
+      "status": "pass",
+      "cir_file": "/tmp/spice_sim_joxlm5c8/rc-filter_R103_C2.cir",
+      "log_file": "/tmp/spice_sim_joxlm5c8/rc-filter_R103_C2.log",
+      "elapsed_s": 0.01,
+      "reference": "R103/C2"
+    },
+    {
+      "subcircuit_type": "decoupling",
+      "components": [
+        "C1"
+      ],
+      "rail": "5Vdc",
+      "cap_count": 1,
+      "expected": {},
+      "simulated": {
+        "z_min_ohms": 0.05,
+        "f_at_zmin_hz": 5308800.0,
+        "z_at_1MHz_ohms": 0.1614,
+        "z_at_100kHz_ohms": 1.5918
+      },
+      "delta": {},
+      "model_note": "generic ESR + parasitic L from self-resonant frequency",
+      "status": "pass",
+      "note": "Z=0.161\u03a9 at 1MHz",
+      "cir_file": "/tmp/spice_sim_joxlm5c8/decoupling_C1.cir",
+      "log_file": "/tmp/spice_sim_joxlm5c8/decoupling_C1.log",
+      "elapsed_s": 0.013,
+      "reference": "C1"
+    }
+  ],
+  "diagnostics": [],
+  "trust_summary": {
+    "total_findings": 0,
+    "trust_level": "high",
+    "by_confidence": {
+      "deterministic": 0,
+      "heuristic": 0,
+      "datasheet_backed": 0
+    },
+    "by_evidence_source": {
+      "datasheet": 0,
+      "topology": 0,
+      "heuristic_rule": 0,
+      "symbol_footprint": 0,
+      "bom": 0,
+      "geometry": 0,
+      "api_lookup": 0
+    },
+    "provenance_coverage_pct": null
+  },
+  "workdir": "/tmp/spice_sim_joxlm5c8",
+  "total_elapsed_s": 0.023,
+  "simulator": "/usr/bin/ngspice",
+  "ngspice": "/usr/bin/ngspice"
+}

@@ -1,0 +1,705 @@
+{
+  "analyzer_type": "gerber",
+  "schema_version": "1.4.0",
+  "directory": "Desafio soldadura con R0805_NE555+CD4017_GERBERS",
+  "generator": "Pcbnew 6.0.7-f9a2dced07~116~ubuntu20.04.1",
+  "layer_count": 2,
+  "board_dimensions": {
+    "width_mm": 86.71,
+    "height_mm": 66.65,
+    "area_mm2": 5779.3,
+    "source": "gbrjob"
+  },
+  "statistics": {
+    "gerber_files": 11,
+    "drill_files": 2,
+    "total_holes": 83,
+    "total_flashes": 972,
+    "total_draws": 32569
+  },
+  "completeness": {
+    "found_layers": [
+      "B.Cu",
+      "B.Mask",
+      "B.Paste",
+      "B.SilkS",
+      "Edge.Cuts",
+      "F.Cu",
+      "F.Mask",
+      "F.Paste",
+      "F.SilkS"
+    ],
+    "expected_layers": [
+      "B.Cu",
+      "B.Mask",
+      "B.Paste",
+      "B.SilkS",
+      "Edge.Cuts",
+      "F.Cu",
+      "F.Mask",
+      "F.Paste",
+      "F.SilkS"
+    ],
+    "missing": [],
+    "extra": [],
+    "has_pth_drill": true,
+    "has_npth_drill": true,
+    "complete": true,
+    "source": "gbrjob"
+  },
+  "alignment": {
+    "aligned": true,
+    "issues": [],
+    "layer_extents": {
+      "B.Cu": {
+        "width": 85.597,
+        "height": 65.531
+      },
+      "B.Mask": {
+        "width": 83.044,
+        "height": 62.978
+      },
+      "B.Paste": {
+        "width": 0,
+        "height": 0
+      },
+      "B.SilkS": {
+        "width": 58.196,
+        "height": 48.4
+      },
+      "Edge.Cuts": {
+        "width": 86.614,
+        "height": 66.548
+      },
+      "F.Cu": {
+        "width": 84.32,
+        "height": 65.531
+      },
+      "F.Mask": {
+        "width": 83.044,
+        "height": 62.978
+      },
+      "F.Paste": {
+        "width": 68.528,
+        "height": 48.056
+      },
+      "F.SilkS": {
+        "width": 84.478,
+        "height": 58.982
+      },
+      "drill_NPTH": {
+        "width": 0,
+        "height": 0
+      },
+      "drill_PTH": {
+        "width": 83.305,
+        "height": 62.978
+      }
+    }
+  },
+  "drill_classification": {
+    "vias": {
+      "count": 10,
+      "tools": [
+        {
+          "diameter_mm": 0.4,
+          "count": 10
+        }
+      ]
+    },
+    "component_holes": {
+      "count": 73,
+      "tools": [
+        {
+          "diameter_mm": 0.5,
+          "count": 32
+        },
+        {
+          "diameter_mm": 0.6,
+          "count": 4
+        },
+        {
+          "diameter_mm": 0.8,
+          "count": 28
+        },
+        {
+          "diameter_mm": 1.0,
+          "count": 3
+        },
+        {
+          "diameter_mm": 1.3,
+          "count": 2
+        },
+        {
+          "diameter_mm": 2.7,
+          "count": 4
+        }
+      ]
+    },
+    "mounting_holes": {
+      "count": 0,
+      "tools": []
+    },
+    "classification_method": "x2_attributes"
+  },
+  "pad_summary": {
+    "smd_apertures": 220,
+    "via_apertures": 20,
+    "heatsink_apertures": 0,
+    "tht_holes": 73,
+    "smd_source": "x2_aperture_function",
+    "smd_ratio": 0.75
+  },
+  "trace_widths": {
+    "unique_widths_mm": [
+      0.25
+    ],
+    "min_trace_mm": 0.25,
+    "max_trace_mm": 0.25,
+    "width_count": 1,
+    "min_feature_mm": 0.25
+  },
+  "gerbers": [
+    {
+      "filename": "Desafio soldadura con R0805_NE555+CD4017-B_Cu.gbl",
+      "layer_type": "B.Cu",
+      "units": "mm",
+      "aperture_count": 15,
+      "flash_count": 83,
+      "draw_count": 3648,
+      "region_count": 1,
+      "x2_attributes": {
+        "GenerationSoftware": "KiCad,Pcbnew,6.0.7-f9a2dced07~116~ubuntu20.04.1",
+        "CreationDate": "2022-08-15T19:31:43-04:00",
+        "ProjectId": "Desafio soldadura con R0805_NE555+CD4017,44657361-6669-46f2-9073-6f6c64616475,rev?",
+        "SameCoordinates": "Original",
+        "FileFunction": "Copper,L2,Bot",
+        "FilePolarity": "Positive"
+      },
+      "aperture_analysis": {
+        "by_function": {
+          "ComponentPad": 13,
+          "ViaPad": 1,
+          "Conductor": 1
+        },
+        "by_function_flashes": {
+          "ComponentPad": 73,
+          "ViaPad": 10,
+          "Conductor": 0
+        },
+        "conductor_widths_mm": [
+          0.25
+        ],
+        "min_feature_mm": 0.25
+      }
+    },
+    {
+      "filename": "Desafio soldadura con R0805_NE555+CD4017-B_Mask.gbs",
+      "layer_type": "B.Mask",
+      "units": "mm",
+      "aperture_count": 13,
+      "flash_count": 73,
+      "draw_count": 0,
+      "region_count": 0,
+      "x2_attributes": {
+        "GenerationSoftware": "KiCad,Pcbnew,6.0.7-f9a2dced07~116~ubuntu20.04.1",
+        "CreationDate": "2022-08-15T19:31:44-04:00",
+        "ProjectId": "Desafio soldadura con R0805_NE555+CD4017,44657361-6669-46f2-9073-6f6c64616475,rev?",
+        "SameCoordinates": "Original",
+        "FileFunction": "Soldermask,Bot",
+        "FilePolarity": "Negative"
+      },
+      "aperture_analysis": {
+        "min_feature_mm": 0.8
+      }
+    },
+    {
+      "filename": "Desafio soldadura con R0805_NE555+CD4017-B_Paste.gbp",
+      "layer_type": "B.Paste",
+      "units": "mm",
+      "aperture_count": 0,
+      "flash_count": 0,
+      "draw_count": 0,
+      "region_count": 0,
+      "x2_attributes": {
+        "GenerationSoftware": "KiCad,Pcbnew,6.0.7-f9a2dced07~116~ubuntu20.04.1",
+        "CreationDate": "2022-08-15T19:31:43-04:00",
+        "ProjectId": "Desafio soldadura con R0805_NE555+CD4017,44657361-6669-46f2-9073-6f6c64616475,rev?",
+        "SameCoordinates": "Original",
+        "FileFunction": "Paste,Bot",
+        "FilePolarity": "Positive"
+      }
+    },
+    {
+      "filename": "Desafio soldadura con R0805_NE555+CD4017-B_Silkscreen.gbo",
+      "layer_type": "B.SilkS",
+      "units": "mm",
+      "aperture_count": 2,
+      "flash_count": 0,
+      "draw_count": 4289,
+      "region_count": 17,
+      "x2_attributes": {
+        "GenerationSoftware": "KiCad,Pcbnew,6.0.7-f9a2dced07~116~ubuntu20.04.1",
+        "CreationDate": "2022-08-15T19:31:43-04:00",
+        "ProjectId": "Desafio soldadura con R0805_NE555+CD4017,44657361-6669-46f2-9073-6f6c64616475,rev?",
+        "SameCoordinates": "Original",
+        "FileFunction": "Legend,Bot",
+        "FilePolarity": "Positive"
+      },
+      "aperture_analysis": {
+        "min_feature_mm": 0.01
+      }
+    },
+    {
+      "filename": "Desafio soldadura con R0805_NE555+CD4017-Edge_Cuts.gm1",
+      "layer_type": "Edge.Cuts",
+      "units": "mm",
+      "aperture_count": 1,
+      "flash_count": 0,
+      "draw_count": 8,
+      "region_count": 0,
+      "x2_attributes": {
+        "GenerationSoftware": "KiCad,Pcbnew,6.0.7-f9a2dced07~116~ubuntu20.04.1",
+        "CreationDate": "2022-08-15T19:31:44-04:00",
+        "ProjectId": "Desafio soldadura con R0805_NE555+CD4017,44657361-6669-46f2-9073-6f6c64616475,rev?",
+        "SameCoordinates": "Original",
+        "FileFunction": "Profile,NP"
+      },
+      "aperture_analysis": {
+        "by_function": {
+          "Profile": 1
+        },
+        "by_function_flashes": {
+          "Profile": 0
+        },
+        "min_feature_mm": 0.1
+      }
+    },
+    {
+      "filename": "Desafio soldadura con R0805_NE555+CD4017-F_Cu.gtl",
+      "layer_type": "F.Cu",
+      "units": "mm",
+      "aperture_count": 17,
+      "flash_count": 303,
+      "draw_count": 18356,
+      "region_count": 3,
+      "x2_attributes": {
+        "GenerationSoftware": "KiCad,Pcbnew,6.0.7-f9a2dced07~116~ubuntu20.04.1",
+        "CreationDate": "2022-08-15T19:31:43-04:00",
+        "ProjectId": "Desafio soldadura con R0805_NE555+CD4017,44657361-6669-46f2-9073-6f6c64616475,rev?",
+        "SameCoordinates": "Original",
+        "FileFunction": "Copper,L1,Top",
+        "FilePolarity": "Positive"
+      },
+      "aperture_analysis": {
+        "by_function": {
+          "SMDPad": 2,
+          "ComponentPad": 13,
+          "ViaPad": 1,
+          "Conductor": 1
+        },
+        "by_function_flashes": {
+          "SMDPad": 220,
+          "ComponentPad": 73,
+          "ViaPad": 10,
+          "Conductor": 0
+        },
+        "conductor_widths_mm": [
+          0.25
+        ],
+        "min_feature_mm": 0.25
+      }
+    },
+    {
+      "filename": "Desafio soldadura con R0805_NE555+CD4017-F_Mask.gts",
+      "layer_type": "F.Mask",
+      "units": "mm",
+      "aperture_count": 15,
+      "flash_count": 293,
+      "draw_count": 0,
+      "region_count": 0,
+      "x2_attributes": {
+        "GenerationSoftware": "KiCad,Pcbnew,6.0.7-f9a2dced07~116~ubuntu20.04.1",
+        "CreationDate": "2022-08-15T19:31:43-04:00",
+        "ProjectId": "Desafio soldadura con R0805_NE555+CD4017,44657361-6669-46f2-9073-6f6c64616475,rev?",
+        "SameCoordinates": "Original",
+        "FileFunction": "Soldermask,Top",
+        "FilePolarity": "Negative"
+      },
+      "aperture_analysis": {
+        "min_feature_mm": 0.5
+      }
+    },
+    {
+      "filename": "Desafio soldadura con R0805_NE555+CD4017-F_Paste.gtp",
+      "layer_type": "F.Paste",
+      "units": "mm",
+      "aperture_count": 2,
+      "flash_count": 220,
+      "draw_count": 0,
+      "region_count": 0,
+      "x2_attributes": {
+        "GenerationSoftware": "KiCad,Pcbnew,6.0.7-f9a2dced07~116~ubuntu20.04.1",
+        "CreationDate": "2022-08-15T19:31:43-04:00",
+        "ProjectId": "Desafio soldadura con R0805_NE555+CD4017,44657361-6669-46f2-9073-6f6c64616475,rev?",
+        "SameCoordinates": "Original",
+        "FileFunction": "Paste,Top",
+        "FilePolarity": "Positive"
+      },
+      "aperture_analysis": {
+        "min_feature_mm": 0.5
+      }
+    },
+    {
+      "filename": "Desafio soldadura con R0805_NE555+CD4017-F_Silkscreen.gto",
+      "layer_type": "F.SilkS",
+      "units": "mm",
+      "aperture_count": 3,
+      "flash_count": 0,
+      "draw_count": 3974,
+      "region_count": 24,
+      "x2_attributes": {
+        "GenerationSoftware": "KiCad,Pcbnew,6.0.7-f9a2dced07~116~ubuntu20.04.1",
+        "CreationDate": "2022-08-15T19:31:43-04:00",
+        "ProjectId": "Desafio soldadura con R0805_NE555+CD4017,44657361-6669-46f2-9073-6f6c64616475,rev?",
+        "SameCoordinates": "Original",
+        "FileFunction": "Legend,Top",
+        "FilePolarity": "Positive"
+      },
+      "aperture_analysis": {
+        "min_feature_mm": 0.01
+      }
+    },
+    {
+      "filename": "Desafio soldadura con R0805_NE555+CD4017-NPTH-drl_map.gbr",
+      "layer_type": "unknown",
+      "units": "mm",
+      "aperture_count": 2,
+      "flash_count": 0,
+      "draw_count": 77,
+      "region_count": 0,
+      "x2_attributes": {
+        "GenerationSoftware": "KiCad,Pcbnew,6.0.7-f9a2dced07~116~ubuntu20.04.1",
+        "CreationDate": "2022-08-15T19:32:14-04:00",
+        "ProjectId": "Desafio soldadura con R0805_NE555+CD4017,44657361-6669-46f2-9073-6f6c64616475,rev?",
+        "SameCoordinates": "Original",
+        "FileFunction": "Drillmap",
+        "FilePolarity": "Positive"
+      },
+      "aperture_analysis": {
+        "min_feature_mm": 0.1
+      }
+    },
+    {
+      "filename": "Desafio soldadura con R0805_NE555+CD4017-PTH-drl_map.gbr",
+      "layer_type": "unknown",
+      "units": "mm",
+      "aperture_count": 8,
+      "flash_count": 0,
+      "draw_count": 2217,
+      "region_count": 0,
+      "x2_attributes": {
+        "GenerationSoftware": "KiCad,Pcbnew,6.0.7-f9a2dced07~116~ubuntu20.04.1",
+        "CreationDate": "2022-08-15T19:32:14-04:00",
+        "ProjectId": "Desafio soldadura con R0805_NE555+CD4017,44657361-6669-46f2-9073-6f6c64616475,rev?",
+        "SameCoordinates": "Original",
+        "FileFunction": "Drillmap",
+        "FilePolarity": "Positive"
+      },
+      "aperture_analysis": {
+        "min_feature_mm": 0.04
+      }
+    }
+  ],
+  "drills": [
+    {
+      "filename": "Desafio soldadura con R0805_NE555+CD4017-NPTH.drl",
+      "type": "NPTH",
+      "units": "mm",
+      "hole_count": 0,
+      "tools": {},
+      "layer_span": [
+        1,
+        2
+      ],
+      "x2_attributes": {
+        "CreationDate": "2022-08-15T19:32:13-04:00",
+        "GenerationSoftware": "Kicad,Pcbnew,6.0.7-f9a2dced07~116~ubuntu20.04.1",
+        "FileFunction": "NonPlated,1,2,NPTH"
+      }
+    },
+    {
+      "filename": "Desafio soldadura con R0805_NE555+CD4017-PTH.drl",
+      "type": "PTH",
+      "units": "mm",
+      "hole_count": 83,
+      "tools": {
+        "T1": {
+          "diameter_mm": 0.4,
+          "hole_count": 10,
+          "aper_function": "Plated,PTH,ViaDrill"
+        },
+        "T2": {
+          "diameter_mm": 0.5,
+          "hole_count": 32,
+          "aper_function": "Plated,PTH,ComponentDrill"
+        },
+        "T3": {
+          "diameter_mm": 0.6,
+          "hole_count": 4,
+          "aper_function": "Plated,PTH,ComponentDrill"
+        },
+        "T4": {
+          "diameter_mm": 0.8,
+          "hole_count": 28,
+          "aper_function": "Plated,PTH,ComponentDrill"
+        },
+        "T5": {
+          "diameter_mm": 1.0,
+          "hole_count": 3,
+          "aper_function": "Plated,PTH,ComponentDrill"
+        },
+        "T6": {
+          "diameter_mm": 1.3,
+          "hole_count": 2,
+          "aper_function": "Plated,PTH,ComponentDrill"
+        },
+        "T7": {
+          "diameter_mm": 2.7,
+          "hole_count": 4,
+          "aper_function": "Plated,PTH,ComponentDrill"
+        }
+      },
+      "layer_span": [
+        1,
+        2
+      ],
+      "x2_attributes": {
+        "CreationDate": "2022-08-15T19:32:13-04:00",
+        "GenerationSoftware": "Kicad,Pcbnew,6.0.7-f9a2dced07~116~ubuntu20.04.1",
+        "FileFunction": "Plated,1,2,PTH"
+      }
+    }
+  ],
+  "drill_tools": {
+    "0.4mm": {
+      "diameter_mm": 0.4,
+      "count": 10,
+      "type": "PTH"
+    },
+    "0.5mm": {
+      "diameter_mm": 0.5,
+      "count": 32,
+      "type": "PTH"
+    },
+    "0.6mm": {
+      "diameter_mm": 0.6,
+      "count": 4,
+      "type": "PTH"
+    },
+    "0.8mm": {
+      "diameter_mm": 0.8,
+      "count": 28,
+      "type": "PTH"
+    },
+    "1.0mm": {
+      "diameter_mm": 1.0,
+      "count": 3,
+      "type": "PTH"
+    },
+    "1.3mm": {
+      "diameter_mm": 1.3,
+      "count": 2,
+      "type": "PTH"
+    },
+    "2.7mm": {
+      "diameter_mm": 2.7,
+      "count": 4,
+      "type": "PTH"
+    }
+  },
+  "job_file": {
+    "generator": "Pcbnew 6.0.7-f9a2dced07~116~ubuntu20.04.1",
+    "vendor": "KiCad",
+    "creation_date": "2022-08-15T19:31:44-04:00",
+    "board_width_mm": 86.714,
+    "board_height_mm": 66.648,
+    "layer_count": 2,
+    "board_thickness_mm": 1.6,
+    "finish": "None",
+    "project_name": "Desafio soldadura con R0805_NE555+CD4017",
+    "design_rules": [
+      {
+        "layers": "Outer",
+        "PadToPad": 0.2,
+        "PadToTrack": 0.2,
+        "TrackToTrack": 0.2,
+        "MinLineWidth": 0.25,
+        "TrackToRegion": 0.508,
+        "RegionToRegion": 0.508
+      }
+    ],
+    "expected_files": [
+      {
+        "path": "Desafio soldadura con R0805_NE555+CD4017-F_Cu.gtl",
+        "function": "Copper,L1,Top",
+        "polarity": "Positive"
+      },
+      {
+        "path": "Desafio soldadura con R0805_NE555+CD4017-B_Cu.gbl",
+        "function": "Copper,L2,Bot",
+        "polarity": "Positive"
+      },
+      {
+        "path": "Desafio soldadura con R0805_NE555+CD4017-F_Paste.gtp",
+        "function": "SolderPaste,Top",
+        "polarity": "Positive"
+      },
+      {
+        "path": "Desafio soldadura con R0805_NE555+CD4017-B_Paste.gbp",
+        "function": "SolderPaste,Bot",
+        "polarity": "Positive"
+      },
+      {
+        "path": "Desafio soldadura con R0805_NE555+CD4017-F_Silkscreen.gto",
+        "function": "Legend,Top",
+        "polarity": "Positive"
+      },
+      {
+        "path": "Desafio soldadura con R0805_NE555+CD4017-B_Silkscreen.gbo",
+        "function": "Legend,Bot",
+        "polarity": "Positive"
+      },
+      {
+        "path": "Desafio soldadura con R0805_NE555+CD4017-F_Mask.gts",
+        "function": "SolderMask,Top",
+        "polarity": "Negative"
+      },
+      {
+        "path": "Desafio soldadura con R0805_NE555+CD4017-B_Mask.gbs",
+        "function": "SolderMask,Bot",
+        "polarity": "Negative"
+      },
+      {
+        "path": "Desafio soldadura con R0805_NE555+CD4017-Edge_Cuts.gm1",
+        "function": "Profile",
+        "polarity": "Positive"
+      }
+    ],
+    "stackup": [
+      {
+        "type": "Legend",
+        "name": "Top Silk Screen"
+      },
+      {
+        "type": "SolderPaste",
+        "name": "Top Solder Paste"
+      },
+      {
+        "type": "SolderMask",
+        "name": "Top Solder Mask"
+      },
+      {
+        "type": "Copper",
+        "name": "F.Cu"
+      },
+      {
+        "type": "Dielectric",
+        "name": "F.Cu/B.Cu",
+        "material": "FR4"
+      },
+      {
+        "type": "Copper",
+        "name": "B.Cu"
+      },
+      {
+        "type": "SolderMask",
+        "name": "Bottom Solder Mask"
+      },
+      {
+        "type": "SolderPaste",
+        "name": "Bottom Solder Paste"
+      },
+      {
+        "type": "Legend",
+        "name": "Bottom Silk Screen"
+      }
+    ]
+  },
+  "findings": [],
+  "assessments": [],
+  "summary": {
+    "total_findings": 0,
+    "by_severity": {
+      "error": 0,
+      "warning": 0,
+      "info": 0
+    }
+  },
+  "trust_summary": {
+    "total_findings": 0,
+    "trust_level": "high",
+    "by_confidence": {
+      "deterministic": 0,
+      "heuristic": 0,
+      "datasheet_backed": 0
+    },
+    "by_evidence_source": {
+      "datasheet": 0,
+      "topology": 0,
+      "heuristic_rule": 0,
+      "symbol_footprint": 0,
+      "bom": 0,
+      "geometry": 0,
+      "api_lookup": 0
+    },
+    "provenance_coverage_pct": null
+  },
+  "inputs": {
+    "source_files": [
+      "Desafio soldadura con R0805_NE555+CD4017_GERBERS/Desafio soldadura con R0805_NE555+CD4017-B_Cu.gbl",
+      "Desafio soldadura con R0805_NE555+CD4017_GERBERS/Desafio soldadura con R0805_NE555+CD4017-B_Mask.gbs",
+      "Desafio soldadura con R0805_NE555+CD4017_GERBERS/Desafio soldadura con R0805_NE555+CD4017-B_Paste.gbp",
+      "Desafio soldadura con R0805_NE555+CD4017_GERBERS/Desafio soldadura con R0805_NE555+CD4017-B_Silkscreen.gbo",
+      "Desafio soldadura con R0805_NE555+CD4017_GERBERS/Desafio soldadura con R0805_NE555+CD4017-Edge_Cuts.gm1",
+      "Desafio soldadura con R0805_NE555+CD4017_GERBERS/Desafio soldadura con R0805_NE555+CD4017-F_Cu.gtl",
+      "Desafio soldadura con R0805_NE555+CD4017_GERBERS/Desafio soldadura con R0805_NE555+CD4017-F_Mask.gts",
+      "Desafio soldadura con R0805_NE555+CD4017_GERBERS/Desafio soldadura con R0805_NE555+CD4017-F_Paste.gtp",
+      "Desafio soldadura con R0805_NE555+CD4017_GERBERS/Desafio soldadura con R0805_NE555+CD4017-F_Silkscreen.gto",
+      "Desafio soldadura con R0805_NE555+CD4017_GERBERS/Desafio soldadura con R0805_NE555+CD4017-NPTH-drl_map.gbr",
+      "Desafio soldadura con R0805_NE555+CD4017_GERBERS/Desafio soldadura con R0805_NE555+CD4017-NPTH.drl",
+      "Desafio soldadura con R0805_NE555+CD4017_GERBERS/Desafio soldadura con R0805_NE555+CD4017-PTH-drl_map.gbr",
+      "Desafio soldadura con R0805_NE555+CD4017_GERBERS/Desafio soldadura con R0805_NE555+CD4017-PTH.drl",
+      "Desafio soldadura con R0805_NE555+CD4017_GERBERS/Desafio soldadura con R0805_NE555+CD4017-job.gbrjob"
+    ],
+    "source_hashes": {
+      "Desafio soldadura con R0805_NE555+CD4017_GERBERS/Desafio soldadura con R0805_NE555+CD4017-B_Cu.gbl": "b533d5e979548c81e9f4c25b8dde5d2f1c3b06db275b4797399d2998522f89f0",
+      "Desafio soldadura con R0805_NE555+CD4017_GERBERS/Desafio soldadura con R0805_NE555+CD4017-B_Mask.gbs": "4c429be5d2d754fd74069c59e07a443d3e4122d5c071e3bdd8ea7aab54f3f0b6",
+      "Desafio soldadura con R0805_NE555+CD4017_GERBERS/Desafio soldadura con R0805_NE555+CD4017-B_Paste.gbp": "7472a28d37dc368b4c346552a7ed774fa3fc62a3664535eb70740ca679ea793d",
+      "Desafio soldadura con R0805_NE555+CD4017_GERBERS/Desafio soldadura con R0805_NE555+CD4017-B_Silkscreen.gbo": "6dfb6902e9d653d6fdbfecf45129ec5723b92221f70c5ce0e2d17cce89f071ed",
+      "Desafio soldadura con R0805_NE555+CD4017_GERBERS/Desafio soldadura con R0805_NE555+CD4017-Edge_Cuts.gm1": "3163fbc8acd9b912c12c7f650f1a2cc20a1e6ba4449cbe4da0d3b8cd8b247a85",
+      "Desafio soldadura con R0805_NE555+CD4017_GERBERS/Desafio soldadura con R0805_NE555+CD4017-F_Cu.gtl": "e757fee5504be0fecf06dede0ed95116ee7d4bf4b03b588def876c9389c9d917",
+      "Desafio soldadura con R0805_NE555+CD4017_GERBERS/Desafio soldadura con R0805_NE555+CD4017-F_Mask.gts": "30dddffff705cab8e3d918d21811c103acbe07a4c5f8494b3985f66a31c320be",
+      "Desafio soldadura con R0805_NE555+CD4017_GERBERS/Desafio soldadura con R0805_NE555+CD4017-F_Paste.gtp": "9b97522de02c2c400a5d40fc30d6ac5d40cadc484c01cdd011c624a2e3ea2ef5",
+      "Desafio soldadura con R0805_NE555+CD4017_GERBERS/Desafio soldadura con R0805_NE555+CD4017-F_Silkscreen.gto": "1edc0ddeeeddb3e154b89ca3560f9e67bf0a32bfe20fd7c5dcb91066ab99f357",
+      "Desafio soldadura con R0805_NE555+CD4017_GERBERS/Desafio soldadura con R0805_NE555+CD4017-NPTH-drl_map.gbr": "59c4c628d8783498584c8add6f0071e0b3a2213a95a526d37cdd22254dbd0361",
+      "Desafio soldadura con R0805_NE555+CD4017_GERBERS/Desafio soldadura con R0805_NE555+CD4017-NPTH.drl": "01fd02e2e5949bafb5d5bbce1e998c5021db2f9488f10b0cd71b6c10fea9bebe",
+      "Desafio soldadura con R0805_NE555+CD4017_GERBERS/Desafio soldadura con R0805_NE555+CD4017-PTH-drl_map.gbr": "768f8094e513e398e86af4568a0502d7efdaa42b6b30cddfbfd1891656ddc2ee",
+      "Desafio soldadura con R0805_NE555+CD4017_GERBERS/Desafio soldadura con R0805_NE555+CD4017-PTH.drl": "76d51154569e58fe6a3ecf3bb05429a41224530763e89bd6fa044e4b9aca53cd",
+      "Desafio soldadura con R0805_NE555+CD4017_GERBERS/Desafio soldadura con R0805_NE555+CD4017-job.gbrjob": "1a842035b4f44edd6941779100b80529d589f3fdac840ed086d2ab64081f6a83"
+    },
+    "run_id": "20261225T104955Z-9b1559",
+    "config_hash": null,
+    "upstream_artifacts": {}
+  },
+  "compat": {
+    "minimum_consumer_version": "1.4.0",
+    "deprecated_fields": [],
+    "experimental_fields": []
+  },
+  "diagnostics": [],
+  "capability_mode_ref": {
+    "source": "analysis/capability_mode.json",
+    "run_id": "20261225T104955Z-9b1559"
+  }
+}

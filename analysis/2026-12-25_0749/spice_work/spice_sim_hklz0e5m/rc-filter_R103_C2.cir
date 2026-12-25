@@ -1,0 +1,21 @@
+* Auto-generated testbench for RC filter: R103/C2
+* Type: low-pass, expected fc = 3.1 Hz
+* Model: ideal passives (exact for RC)
+
+
+R103 __unnamed_16 __unnamed_4 51k
+
+C2 __unnamed_4 0 1u
+
+* AC stimulus
+VAC __unnamed_16 0 DC 0 AC 1
+
+.control
+ac dec 100 100m 312
+meas ac fc_sim when vdb(__unnamed_4)=-3
+meas ac phase_fc find vp(__unnamed_4) at=fc_sim
+echo "fc_sim=$&fc_sim phase_fc=$&phase_fc has_parasitics=0" > rc-filter_R103_C2.out
+quit
+.endc
+
+.end

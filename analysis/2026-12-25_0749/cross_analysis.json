@@ -1,0 +1,273 @@
+{
+  "analyzer_type": "cross_analysis",
+  "schema_version": "1.4.0",
+  "inputs": {
+    "source_files": [
+      "analysis/2026-12-25_0749/schematic.json",
+      "analysis/2026-12-25_0749/pcb.json"
+    ],
+    "source_hashes": {
+      "analysis/2026-12-25_0749/schematic.json": "adccaa85a4238fb9fcf546eca85a15bd738e4116d8ed99bfcf51143a45e74265",
+      "analysis/2026-12-25_0749/pcb.json": "9e5329be3546bfb7edc8e38be23cb4a9f8dc9fafd53f7e02ffbf82a0c637f6e5"
+    },
+    "run_id": "20261225T104953Z-a328a5",
+    "config_hash": null,
+    "upstream_artifacts": {
+      "schematic": {
+        "path": "analysis/2026-12-25_0749/schematic.json",
+        "sha256": "adccaa85a4238fb9fcf546eca85a15bd738e4116d8ed99bfcf51143a45e74265",
+        "schema_version": "1.4.0",
+        "run_id": "20261225T104953Z-a328a5"
+      },
+      "pcb": {
+        "path": "analysis/2026-12-25_0749/pcb.json",
+        "sha256": "9e5329be3546bfb7edc8e38be23cb4a9f8dc9fafd53f7e02ffbf82a0c637f6e5",
+        "schema_version": "1.4.0",
+        "run_id": "20261225T104953Z-a328a5"
+      }
+    }
+  },
+  "compat": {
+    "minimum_consumer_version": "1.4.0",
+    "deprecated_fields": [],
+    "experimental_fields": []
+  },
+  "diagnostics": [],
+  "elapsed_s": 0.028,
+  "summary": {
+    "total_findings": 3,
+    "by_severity": {
+      "error": 0,
+      "warning": 0,
+      "info": 3
+    }
+  },
+  "findings": [
+    {
+      "detector": "check_decoupling_adequacy",
+      "rule_id": "DA-001",
+      "category": "power_integrity",
+      "summary": "Rail 5Vdc: 1 caps for 2 ICs",
+      "description": "Power rail 5Vdc has 1 decoupling cap(s) for 2 IC(s). Best practice: at least one 100nF per IC.",
+      "components": [],
+      "nets": [
+        "5Vdc"
+      ],
+      "pins": [],
+      "severity": "info",
+      "confidence": "heuristic",
+      "evidence_source": "topology",
+      "recommendation": "Add 1 more 100nF caps on 5Vdc.",
+      "fix_params": {
+        "type": "add_component",
+        "components": [
+          {
+            "type": "capacitor",
+            "value": "100n",
+            "net_from": "5Vdc",
+            "net_to": "GND"
+          }
+        ],
+        "basis": "One 100nF per IC power pin pair minimum"
+      },
+      "report_context": {
+        "section": "Power Integrity",
+        "impact": "Increased power supply noise and EMI",
+        "standard_ref": ""
+      },
+      "schema_era": "v3.0",
+      "finding_id": "cross_analysis:DA-001:5vdc",
+      "stages": [
+        "pre_fab"
+      ]
+    },
+    {
+      "detector": "check_cross_validation",
+      "rule_id": "XV-001",
+      "category": "design_sync",
+      "summary": "3 component(s) in PCB but not schematic",
+      "description": "Extra in PCB: REF**, kibuzzard-62FAA7FD, kibuzzard-62FACC93.",
+      "components": [
+        "REF**",
+        "kibuzzard-62FAA7FD",
+        "kibuzzard-62FACC93"
+      ],
+      "nets": [],
+      "pins": [],
+      "severity": "info",
+      "confidence": "deterministic",
+      "evidence_source": "topology",
+      "recommendation": "Verify these are intentional (mounting holes, test points, fiducials).",
+      "report_context": {
+        "section": "Design Sync",
+        "impact": "",
+        "standard_ref": ""
+      },
+      "schema_era": "v3.0",
+      "finding_id": "cross_analysis:XV-001:ref",
+      "stages": [
+        "pre_fab"
+      ]
+    },
+    {
+      "detector": "check_via_stitching_density",
+      "rule_id": "VS-002",
+      "category": "via_stitching",
+      "summary": "Via stitching sparse: 50% of board lacks ground vias",
+      "description": "50% of board area (at 73.2mm grid) has no ground stitching vias. For 100MHz, lambda/20 = 73.2mm.",
+      "components": [],
+      "nets": [],
+      "pins": [],
+      "severity": "info",
+      "confidence": "heuristic",
+      "evidence_source": "topology",
+      "recommendation": "Add ground stitching vias at <= 73mm intervals.",
+      "report_context": {
+        "section": "Via Stitching",
+        "impact": "Degraded ground plane connectivity at high frequencies",
+        "standard_ref": ""
+      },
+      "schema_era": "v3.0",
+      "finding_id": "cross_analysis:VS-002:7e51bda33e76",
+      "stages": [
+        "layout"
+      ]
+    }
+  ],
+  "assessments": [],
+  "checks_run": [
+    {
+      "check": "CC-001",
+      "ran": true,
+      "reason_skipped": null,
+      "items_examined": 0,
+      "findings": 0
+    },
+    {
+      "check": "EG-001",
+      "ran": true,
+      "reason_skipped": null,
+      "items_examined": 0,
+      "findings": 0
+    },
+    {
+      "check": "DA-001",
+      "ran": true,
+      "reason_skipped": null,
+      "items_examined": 1,
+      "findings": 1
+    },
+    {
+      "check": "XV-001..003",
+      "ran": true,
+      "reason_skipped": null,
+      "items_examined": 125,
+      "findings": 1
+    },
+    {
+      "check": "XV-004",
+      "ran": true,
+      "reason_skipped": null,
+      "items_examined": 0,
+      "findings": 0
+    },
+    {
+      "check": "NR-001",
+      "ran": true,
+      "reason_skipped": null,
+      "items_examined": 232,
+      "findings": 0
+    },
+    {
+      "check": "RP-002",
+      "ran": true,
+      "reason_skipped": null,
+      "items_examined": 232,
+      "findings": 0
+    },
+    {
+      "check": "TW-001",
+      "ran": false,
+      "reason_skipped": "no power regulator current estimates in schematic analysis",
+      "items_examined": 0,
+      "findings": 0
+    },
+    {
+      "check": "PS-002",
+      "ran": true,
+      "reason_skipped": null,
+      "items_examined": 118,
+      "findings": 0
+    },
+    {
+      "check": "VS-002",
+      "ran": true,
+      "reason_skipped": null,
+      "items_examined": 19,
+      "findings": 1
+    },
+    {
+      "check": "DP-005",
+      "ran": false,
+      "reason_skipped": "no differential pairs classified in schematic net_classifications",
+      "items_examined": 0,
+      "findings": 0
+    }
+  ],
+  "trust_summary": {
+    "total_findings": 3,
+    "trust_level": "low",
+    "by_confidence": {
+      "deterministic": 1,
+      "heuristic": 2,
+      "datasheet_backed": 0
+    },
+    "by_evidence_source": {
+      "datasheet": 0,
+      "topology": 3,
+      "heuristic_rule": 0,
+      "symbol_footprint": 0,
+      "bom": 0,
+      "geometry": 0,
+      "api_lookup": 0
+    },
+    "provenance_coverage_pct": 0.0
+  },
+  "audience_summary": {
+    "designer": {
+      "total_findings": 3,
+      "by_severity": {
+        "error": 0,
+        "warning": 0,
+        "info": 3
+      },
+      "by_category": {
+        "power_integrity": 1,
+        "design_sync": 1,
+        "via_stitching": 1
+      },
+      "top_issues": []
+    },
+    "reviewer": {
+      "total_findings": 0,
+      "by_category": {},
+      "top_issues": []
+    },
+    "manager": {
+      "risk_level": "none",
+      "blocker_count": 0,
+      "warning_count": 0,
+      "stage_readiness": {
+        "schematic": "pass",
+        "layout": "pass",
+        "pre_fab": "pass",
+        "bring_up": "pass"
+      },
+      "one_liner": "No errors or warnings \u2014 all stages ready."
+    }
+  },
+  "capability_mode_ref": {
+    "source": "analysis/capability_mode.json",
+    "run_id": "20261225T104953Z-a328a5"
+  }
+}

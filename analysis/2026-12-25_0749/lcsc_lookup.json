@@ -1,0 +1,488 @@
+{
+  "C28323": {
+    "query": "C28323",
+    "count": 1,
+    "total_matches": 1,
+    "components": [
+      {
+        "lcsc_code": "C28323",
+        "lcsc_id": 28323,
+        "mpn": "CL21B105KBFNNNE",
+        "manufacturer": "Samsung Electro-Mechanics",
+        "package": "0805",
+        "description": "1uF 50V X7R \u00b110% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+        "is_basic": true,
+        "stock": 4290627,
+        "price_usd": 0.051,
+        "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C28323",
+        "attributes": {},
+        "prices": [
+          {
+            "min_qty": 10,
+            "price": 0.0175
+          },
+          {
+            "min_qty": 100,
+            "price": 0.0134
+          },
+          {
+            "min_qty": 300,
+            "price": 0.0116
+          },
+          {
+            "min_qty": 2000,
+            "price": 0.0103
+          },
+          {
+            "min_qty": 4000,
+            "price": 0.0097
+          },
+          {
+            "min_qty": 10000,
+            "price": 0.0094
+          }
+        ]
+      }
+    ]
+  },
+  "C84256": {
+    "query": "C84256",
+    "count": 1,
+    "total_matches": 1,
+    "components": [
+      {
+        "lcsc_code": "C84256",
+        "lcsc_id": 84256,
+        "mpn": "NCD0805R1",
+        "manufacturer": "NATIONSTAR",
+        "package": "0805",
+        "description": "-30\u2103~+85\u2103 1.6V~2.6V 130\u00b0 195mcd 25mA 615nm~630nm 630nm 65mW Discrete Diode Red 0805 LED Indication - Discrete ROHS",
+        "is_basic": true,
+        "stock": 4039907,
+        "price_usd": 0.0135,
+        "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/e3e35db60c068efe42b02d21fe498cf3.pdf?productCode=C84256",
+        "attributes": {},
+        "prices": [
+          {
+            "min_qty": 50,
+            "price": 0.0135
+          },
+          {
+            "min_qty": 500,
+            "price": 0.0106
+          },
+          {
+            "min_qty": 3000,
+            "price": 0.0089
+          },
+          {
+            "min_qty": 6000,
+            "price": 0.0079
+          },
+          {
+            "min_qty": 24000,
+            "price": 0.0075
+          },
+          {
+            "min_qty": 51000,
+            "price": 0.0072
+          }
+        ]
+      }
+    ]
+  },
+  "C2296": {
+    "query": "C2296",
+    "count": 1,
+    "total_matches": 1,
+    "components": [
+      {
+        "lcsc_code": "C2296",
+        "lcsc_id": 2296,
+        "mpn": "KT-0805Y",
+        "manufacturer": "Hubei KENTO Elec",
+        "package": "0805",
+        "description": "-40\u2103~+85\u2103 1.8V~2.4V 120\u00b0 175mcd 40mW 584nm~594nm 596nm Discrete Diode Water Clear Yellow 0805 LED Indication - Discrete ROHS",
+        "is_basic": true,
+        "stock": 722262,
+        "price_usd": 0.0147,
+        "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/3f6a14f9ea2fc39f6e05d2ab0fa53e2b.pdf?productCode=C2296",
+        "attributes": {},
+        "prices": [
+          {
+            "min_qty": 50,
+            "price": 0.0125
+          },
+          {
+            "min_qty": 500,
+            "price": 0.0098
+          },
+          {
+            "min_qty": 3000,
+            "price": 0.0084
+          },
+          {
+            "min_qty": 6000,
+            "price": 0.0069
+          },
+          {
+            "min_qty": 51000,
+            "price": 0.0068
+          }
+        ]
+      }
+    ]
+  },
+  "C2297": {
+    "query": "C2297",
+    "count": 1,
+    "total_matches": 1,
+    "components": [
+      {
+        "lcsc_code": "C2297",
+        "lcsc_id": 2297,
+        "mpn": "KT-0805G",
+        "manufacturer": "Hubei KENTO Elec",
+        "package": "0805",
+        "description": "-40\u2103~+85\u2103 100mW 120\u00b0 2.6V~3.1V 430mcd 513nm~528nm 525nm 5mA Discrete Diode Emerald Green Water Clear 0805 LED Indication - Discrete ROHS",
+        "is_basic": true,
+        "stock": 3127512,
+        "price_usd": 0.0164,
+        "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/de342fde3322df0797012cd7a04e2194.pdf?productCode=C2297",
+        "attributes": {},
+        "prices": [
+          {
+            "min_qty": 50,
+            "price": 0.0166
+          },
+          {
+            "min_qty": 500,
+            "price": 0.0129
+          },
+          {
+            "min_qty": 3000,
+            "price": 0.0102
+          },
+          {
+            "min_qty": 6000,
+            "price": 0.009
+          },
+          {
+            "min_qty": 24000,
+            "price": 0.0085
+          },
+          {
+            "min_qty": 51000,
+            "price": 0.0081
+          }
+        ]
+      }
+    ]
+  },
+  "C34499": {
+    "query": "C34499",
+    "count": 1,
+    "total_matches": 1,
+    "components": [
+      {
+        "lcsc_code": "C34499",
+        "lcsc_id": 34499,
+        "mpn": "KT-0805W",
+        "manufacturer": "Hubei KENTO Elec",
+        "package": "0805",
+        "description": "-30\u2103~+85\u2103 120\u00b0 13172K~100000K 2.6V~3.2V 25mA 350mcd 80mW Discrete Diode Top-mount White Yellow Lens 0805 LED Indication - Discrete ROHS",
+        "is_basic": true,
+        "stock": 432801,
+        "price_usd": 0.0196,
+        "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/48953f05e6e6e0a517af2e319c9c297c.pdf?productCode=C34499",
+        "attributes": {},
+        "prices": [
+          {
+            "min_qty": 50,
+            "price": 0.0199
+          },
+          {
+            "min_qty": 500,
+            "price": 0.0158
+          },
+          {
+            "min_qty": 3000,
+            "price": 0.0123
+          },
+          {
+            "min_qty": 6000,
+            "price": 0.0109
+          },
+          {
+            "min_qty": 24000,
+            "price": 0.0097
+          },
+          {
+            "min_qty": 51000,
+            "price": 0.0091
+          }
+        ]
+      }
+    ]
+  },
+  "C17520": {
+    "query": "C17520",
+    "count": 1,
+    "total_matches": 1,
+    "components": [
+      {
+        "lcsc_code": "C17520",
+        "lcsc_id": 17520,
+        "mpn": "0805W8F2201T5E",
+        "manufacturer": "UNI-ROYAL",
+        "package": "0805",
+        "description": "-55\u2103~+155\u2103 125mW 150V 2.2k\u03a9 Thick Film Resistor \u00b11% \u00b1100ppm/\u2103 0805 Chip Resistor - Surface Mount ROHS",
+        "is_basic": true,
+        "stock": 2138732,
+        "price_usd": 0.0051,
+        "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C17520",
+        "attributes": {},
+        "prices": [
+          {
+            "min_qty": 100,
+            "price": 0.0035
+          },
+          {
+            "min_qty": 1000,
+            "price": 0.0026
+          },
+          {
+            "min_qty": 5000,
+            "price": 0.0022
+          },
+          {
+            "min_qty": 10000,
+            "price": 0.002
+          },
+          {
+            "min_qty": 50000,
+            "price": 0.0017
+          }
+        ]
+      }
+    ]
+  },
+  "C17414": {
+    "query": "C17414",
+    "count": 1,
+    "total_matches": 1,
+    "components": [
+      {
+        "lcsc_code": "C17414",
+        "lcsc_id": 17414,
+        "mpn": "0805W8F1002T5E",
+        "manufacturer": "UNI-ROYAL",
+        "package": "0805",
+        "description": "-55\u2103~+155\u2103 10k\u03a9 125mW 150V Thick Film Resistor \u00b11% \u00b1100ppm/\u2103 0805 Chip Resistor - Surface Mount ROHS",
+        "is_basic": true,
+        "stock": 35335204,
+        "price_usd": 0.0034,
+        "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C17414",
+        "attributes": {},
+        "prices": [
+          {
+            "min_qty": 100,
+            "price": 0.0032
+          },
+          {
+            "min_qty": 1000,
+            "price": 0.0024
+          },
+          {
+            "min_qty": 5000,
+            "price": 0.0016
+          },
+          {
+            "min_qty": 10000,
+            "price": 0.0014
+          },
+          {
+            "min_qty": 50000,
+            "price": 0.0012
+          }
+        ]
+      }
+    ]
+  },
+  "C17408": {
+    "query": "C17408",
+    "count": 1,
+    "total_matches": 1,
+    "components": [
+      {
+        "lcsc_code": "C17408",
+        "lcsc_id": 17408,
+        "mpn": "0805W8F1000T5E",
+        "manufacturer": "UNI-ROYAL",
+        "package": "0805",
+        "description": "-55\u2103~+155\u2103 100\u03a9 125mW 150V Thick Film Resistor \u00b11% \u00b1100ppm/\u2103 0805 Chip Resistor - Surface Mount ROHS",
+        "is_basic": true,
+        "stock": 4315999,
+        "price_usd": 0.0042,
+        "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C17408",
+        "attributes": {},
+        "prices": [
+          {
+            "min_qty": 100,
+            "price": 0.0032
+          },
+          {
+            "min_qty": 1000,
+            "price": 0.0023
+          },
+          {
+            "min_qty": 5000,
+            "price": 0.0018
+          },
+          {
+            "min_qty": 10000,
+            "price": 0.0015
+          },
+          {
+            "min_qty": 50000,
+            "price": 0.0013
+          }
+        ]
+      }
+    ]
+  },
+  "C17737": {
+    "query": "C17737",
+    "count": 1,
+    "total_matches": 1,
+    "components": [
+      {
+        "lcsc_code": "C17737",
+        "lcsc_id": 17737,
+        "mpn": "0805W8F5102T5E",
+        "manufacturer": "UNI-ROYAL",
+        "package": "0805",
+        "description": "-55\u2103~+155\u2103 125mW 150V 51k\u03a9 Thick Film Resistor \u00b11% \u00b1100ppm/\u2103 0805 Chip Resistor - Surface Mount ROHS",
+        "is_basic": true,
+        "stock": 520384,
+        "price_usd": 0.0067,
+        "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C17737",
+        "attributes": {},
+        "prices": [
+          {
+            "min_qty": 100,
+            "price": 0.0039
+          },
+          {
+            "min_qty": 1000,
+            "price": 0.003
+          },
+          {
+            "min_qty": 5000,
+            "price": 0.0021
+          },
+          {
+            "min_qty": 10000,
+            "price": 0.0019
+          },
+          {
+            "min_qty": 50000,
+            "price": 0.0016
+          }
+        ]
+      }
+    ]
+  },
+  "C7593": {
+    "query": "C7593",
+    "count": 1,
+    "total_matches": 1,
+    "components": [
+      {
+        "lcsc_code": "C7593",
+        "lcsc_id": 7593,
+        "mpn": "NE555DR",
+        "manufacturer": "TI",
+        "package": "SOIC-8",
+        "description": "0\u2103~+70\u2103 10mA 4.5V~16V SOIC-8 555 Timers / Counters ROHS",
+        "is_basic": false,
+        "stock": 226466,
+        "price_usd": 0.1204,
+        "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/351bc9dfa58444c8ac1abb0fb5d36ad8.pdf?productCode=C7593",
+        "attributes": {},
+        "prices": [
+          {
+            "min_qty": 5,
+            "price": 0.1111
+          },
+          {
+            "min_qty": 50,
+            "price": 0.0889
+          },
+          {
+            "min_qty": 150,
+            "price": 0.0775
+          },
+          {
+            "min_qty": 500,
+            "price": 0.068
+          },
+          {
+            "min_qty": 2500,
+            "price": 0.0648
+          },
+          {
+            "min_qty": 5000,
+            "price": 0.0625
+          }
+        ]
+      }
+    ]
+  },
+  "C11349": {
+    "query": "C11349",
+    "count": 1,
+    "total_matches": 1,
+    "components": [
+      {
+        "lcsc_code": "C11349",
+        "lcsc_id": 11349,
+        "mpn": "CD4017BM96",
+        "manufacturer": "TI",
+        "package": "SOIC-16",
+        "description": "-55\u2103~+125\u2103 1 135ns 3V~18V 5.5MHz Asynchronous Divide-by-10 Rising Edge Up Counter SOIC-16 Counters, Dividers ROHS",
+        "is_basic": false,
+        "stock": 19975,
+        "price_usd": 0.7311,
+        "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/f5b2c8c83d5542b4b9a0b233684eb66d.pdf?productCode=C11349",
+        "attributes": {},
+        "prices": [
+          {
+            "min_qty": 1,
+            "price": 0.8051
+          },
+          {
+            "min_qty": 10,
+            "price": 0.6457
+          },
+          {
+            "min_qty": 30,
+            "price": 0.5669
+          },
+          {
+            "min_qty": 100,
+            "price": 0.488
+          },
+          {
+            "min_qty": 500,
+            "price": 0.4157
+          },
+          {
+            "min_qty": 1000,
+            "price": 0.3911
+          }
+        ]
+      }
+    ]
+  }
+}

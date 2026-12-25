@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "project": "Desafio soldadura con R0805_NE555+CD4017.kicad_pro",
+  "current": "2026-12-25_0749",
+  "runs": {
+    "2026-12-25_0749": {
+      "source_hashes": {
+        "Desafio soldadura con R0805_NE555+CD4017.kicad_sch": "sha256:a4f11abfdd5c1893542747b2f83082f284b20d9becbfc44badc3044fddcdabff",
+        "Desafio soldadura con R0805_NE555+CD4017.kicad_pcb": "sha256:de8454e927f162145dcbc034525b51fb39d08d2379d0cd884cc03260120bc7ac",
+        "schematic.json": "sha256:adccaa85a4238fb9fcf546eca85a15bd738e4116d8ed99bfcf51143a45e74265",
+        "pcb.json": "sha256:9e5329be3546bfb7edc8e38be23cb4a9f8dc9fafd53f7e02ffbf82a0c637f6e5"
+      },
+      "outputs": {
+        "schematic": "schematic.json",
+        "pcb": "pcb.json",
+        "cross_analysis": "cross_analysis.json",
+        "thermal": "thermal.json",
+        "spice": "spice.json",
+        "emc": "emc.json",
+        "gerber": "gerber.json"
+      },
+      "scripts": {
+        "schematic": "analyze_schematic.py Desafio soldadura con R0805_NE555+CD4017.kicad_sch"
+      },
+      "generated": "2026-12-25T07:49:55-03:00",
+      "pinned": false
+    }
+  }
+}

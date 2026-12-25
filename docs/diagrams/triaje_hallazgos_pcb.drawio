@@ -1,0 +1,89 @@
+<mxfile host="app.diagrams.net" modified="2026-12-25T01:55:00.000Z" agent="Antigravity" version="24.0.0" type="device">
+  <diagram id="triaje-hallazgos-pcb" name="Triaje de Hallazgos PCB">
+    <mxGraphModel dx="1200" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1020" pageHeight="830" background="#ffffff" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <!-- Title Banner -->
+        <mxCell id="title" value="&lt;b style=&quot;font-size:18px;&quot;&gt;Flujo de Triaje de Hallazgos en Revisión PCB&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;color:#cbd5e1;&quot;&gt;Criterio práctico para filtrar alertas de kicad-happy, KiCad DRC/ERC y ngspice&lt;/span&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#0f172a;strokeColor=none;fontColor=#ffffff;fontFamily=Helvetica;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="30" y="20" width="960" height="60" as="geometry" />
+        </mxCell>
+
+        <!-- Start Node -->
+        <mxCell id="start" value="&lt;b style=&quot;font-size:14px;&quot;&gt;Alerta del analizador&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;color:#1e3a8a;&quot;&gt;(kicad-happy / DRC / ERC / SPICE)&lt;/span&gt;" style="rounded=1;arcSize=20;whiteSpace=wrap;html=1;fillColor=#dbeafe;strokeColor=#2563eb;strokeWidth=2;fontColor=#0f172a;fontFamily=Helvetica;align=center;verticalAlign=middle;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="105" y="106" width="340" height="62" as="geometry" />
+        </mxCell>
+
+        <!-- Decision 1 -->
+        <mxCell id="d1" value="&lt;b style=&quot;font-size:13px;&quot;&gt;¿Confirmado en&lt;br&gt;archivos crudos o&lt;br&gt;datasheet?&lt;/b&gt;" style="rhombus;whiteSpace=wrap;html=1;fillColor=#eff6ff;strokeColor=#2563eb;strokeWidth=2;fontColor=#0f172a;fontFamily=Helvetica;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="100" y="200" width="350" height="132" as="geometry" />
+        </mxCell>
+
+        <!-- Card 1: Falso positivo -->
+        <mxCell id="c1" value="&lt;b style=&quot;font-size:14px;color:#334155;&quot;&gt;Falso positivo — Descartar&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;color:#475569;&quot;&gt;Documentar justificación en el informe.&lt;br&gt;Ej.: gráficos &lt;i&gt;REF**&lt;/i&gt; o topología RC mal detectada&lt;/span&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#f1f5f9;strokeColor=#64748b;strokeWidth=2;fontColor=#1e293b;fontFamily=Helvetica;align=left;verticalAlign=middle;spacingLeft=18;spacingRight=14;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="570" y="218" width="415" height="96" as="geometry" />
+        </mxCell>
+
+        <!-- Decision 2 -->
+        <mxCell id="d2" value="&lt;b style=&quot;font-size:13px;&quot;&gt;¿Afecta manufactura&lt;br&gt;física o seguridad&lt;br&gt;eléctrica?&lt;/b&gt;" style="rhombus;whiteSpace=wrap;html=1;fillColor=#eff6ff;strokeColor=#2563eb;strokeWidth=2;fontColor=#0f172a;fontFamily=Helvetica;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="100" y="380" width="350" height="132" as="geometry" />
+        </mxCell>
+
+        <!-- Card 2: CORREGIR SIEMPRE -->
+        <mxCell id="c2" value="&lt;b style=&quot;font-size:14px;color:#991b1b;&quot;&gt;CORREGIR SIEMPRE antes de fabricar&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;color:#7f1d1d;&quot;&gt;Bloqueante real de producción o seguridad.&lt;br&gt;Ej.: cobre a 0.0 mm del borde, polaridad invertida&lt;/span&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#fee2e2;strokeColor=#dc2626;strokeWidth=2.5;fontColor=#7f1d1d;fontFamily=Helvetica;align=left;verticalAlign=middle;spacingLeft=18;spacingRight=14;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="570" y="398" width="415" height="96" as="geometry" />
+        </mxCell>
+
+        <!-- Decision 3 -->
+        <mxCell id="d3" value="&lt;b style=&quot;font-size:13px;&quot;&gt;¿Aplica a la frecuencia&lt;br&gt;y corriente de ESTA&lt;br&gt;placa?&lt;/b&gt;" style="rhombus;whiteSpace=wrap;html=1;fillColor=#eff6ff;strokeColor=#2563eb;strokeWidth=2;fontColor=#0f172a;fontFamily=Helvetica;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="100" y="560" width="350" height="132" as="geometry" />
+        </mxCell>
+
+        <!-- Card 3: Corregir o documentar -->
+        <mxCell id="c3" value="&lt;b style=&quot;font-size:14px;color:#92400e;&quot;&gt;Corregir o documentar riesgo residual&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;color:#78350f;&quot;&gt;Evaluar margen peor caso en temperatura y silicio.&lt;br&gt;Ej.: margen V_OH / V_IH, desacoplo de MCU/RF&lt;/span&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#fef3c7;strokeColor=#d97706;strokeWidth=2;fontColor=#78350f;fontFamily=Helvetica;align=left;verticalAlign=middle;spacingLeft=18;spacingRight=14;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="570" y="578" width="415" height="96" as="geometry" />
+        </mxCell>
+
+        <!-- Card 4: Aceptar con criterio -->
+        <mxCell id="c4" value="&lt;b style=&quot;font-size:14px;color:#065f46;&quot;&gt;Aceptar con criterio y aprender la regla&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;color:#064e3b;&quot;&gt;Bajo impacto en esta placa; recordar para diseños rápidos.&lt;br&gt;Ej.: GP-001 / RP-001 en LEDs a 11.6 Hz&lt;/span&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#d1fae5;strokeColor=#059669;strokeWidth=2;fontColor=#064e3b;fontFamily=Helvetica;align=center;verticalAlign=middle;spacingLeft=14;spacingRight=14;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="58" y="736" width="434" height="74" as="geometry" />
+        </mxCell>
+
+        <!-- Note Box bottom-right -->
+        <mxCell id="note" value="&lt;b style=&quot;font-size:12px;color:#1e40af;&quot;&gt;Regla de oro del triaje:&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:11.5px;color:#334155;&quot;&gt;Ni &lt;b&gt;DRC = 0&lt;/b&gt; garantiza fabricabilidad ni &lt;b&gt;EMC &quot;error&quot;&lt;/b&gt; implica que una placa lenta falle. Contrasta siempre contra archivos crudos, datasheets y la física del circuito.&lt;/span&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#f8fafc;strokeColor=#94a3b8;strokeWidth=1.5;dashed=1;fontFamily=Helvetica;align=left;verticalAlign=middle;spacingLeft=14;spacingRight=12;" vertex="1" parent="1">
+          <mxGeometry x="570" y="736" width="415" height="74" as="geometry" />
+        </mxCell>
+
+        <!-- Edges -->
+        <mxCell id="e0" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=2;endArrow=block;endFill=1;" edge="1" parent="1" source="start" target="d1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="e1_no" value="&lt;b&gt;No&lt;/b&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#64748b;strokeWidth=2;endArrow=block;endFill=1;fontSize=12;fontColor=#334155;fontFamily=Helvetica;labelBackgroundColor=#ffffff;labelBorderColor=#cbd5e1;" edge="1" parent="1" source="d1" target="c1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="e1_yes" value="&lt;b&gt;Sí&lt;/b&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#2563eb;strokeWidth=2;endArrow=block;endFill=1;fontSize=12;fontColor=#1d4ed8;fontFamily=Helvetica;labelBackgroundColor=#ffffff;labelBorderColor=#93c5fd;" edge="1" parent="1" source="d1" target="d2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="e2_yes" value="&lt;b&gt;Sí&lt;/b&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#dc2626;strokeWidth=2.5;endArrow=block;endFill=1;fontSize=12;fontColor=#991b1b;fontFamily=Helvetica;labelBackgroundColor=#ffffff;labelBorderColor=#fca5a5;" edge="1" parent="1" source="d2" target="c2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="e2_no" value="&lt;b&gt;No&lt;/b&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#2563eb;strokeWidth=2;endArrow=block;endFill=1;fontSize=12;fontColor=#1d4ed8;fontFamily=Helvetica;labelBackgroundColor=#ffffff;labelBorderColor=#93c5fd;" edge="1" parent="1" source="d2" target="d3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="e3_yes" value="&lt;b&gt;Sí&lt;/b&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#d97706;strokeWidth=2;endArrow=block;endFill=1;fontSize=12;fontColor=#92400e;fontFamily=Helvetica;labelBackgroundColor=#ffffff;labelBorderColor=#fcd34d;" edge="1" parent="1" source="d3" target="c3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="e3_no" value="&lt;b&gt;No&lt;/b&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#059669;strokeWidth=2;endArrow=block;endFill=1;fontSize=12;fontColor=#065f46;fontFamily=Helvetica;labelBackgroundColor=#ffffff;labelBorderColor=#6ee7b7;" edge="1" parent="1" source="d3" target="c4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -292,14 +292,28 @@ Desafio soldadura con R0805_NE555+CD4017/
 ├── Desafio soldadura con R0805_NE555+CD4017.csv         # BOM agrupado exportado desde el esquemático
 ├── Esquematico.pdf                                      # Esquemático en PDF para lectura rápida
 ├── fabrication-toolkit-options.json                     # Opciones guardadas de Fabrication Toolkit
+├── .kicad-happy.json                                    # Configuración de caché y tracking Git para kicad-happy
+├── analysis/                                            # Resultados deterministas de kicad-happy, ngspice y ERC/DRC
+│   ├── manifest.json                                    # Índice y trazabilidad de corridas (para diffs entre revisiones)
+│   └── 2026-12-25_0749/                                 # Salidas JSON (esquemático, PCB, EMC, SPICE, parásitos, Gerbers, LCSC)
+├── datasheets/                                          # Hojas de datos oficiales de TI usadas en la verificación
+│   ├── CD4017B_TI.pdf                                   # CD4017BM96 (SCHS027C)
+│   └── NE555DR_C7593.pdf                                # NE555DR (SLFS022H)
 ├── bom/
 │   └── ibom.html                                        # Interactive HTML BOM con columna LCSC para montaje manual
 ├── docs/
-│   └── diagrams/                                        # Diagramas Draw.io (.drawio editables + exportaciones PNG)
-│       ├── arquitectura_circuito.drawio
-│       ├── arquitectura_circuito.png
-│       ├── economia_escala_pcba.drawio
-│       └── economia_escala_pcba.png
+│   ├── diagrams/                                        # Diagramas Draw.io (.drawio editables + exportaciones PNG)
+│   │   ├── arquitectura_circuito.drawio
+│   │   ├── arquitectura_circuito.png
+│   │   ├── economia_escala_pcba.drawio
+│   │   ├── economia_escala_pcba.png
+│   │   ├── retorno_emc_gp001_rp001.drawio
+│   │   ├── retorno_emc_gp001_rp001.drawio.png
+│   │   ├── triaje_hallazgos_pcb.drawio
+│   │   └── triaje_hallazgos_pcb.drawio.png
+│   └── review/                                          # Informes de revisión de diseño (patrón *review*.md)
+│       ├── design_review_report.md                      # Informe técnico completo
+│       └── guia_pedagogica_revision_pcb.md              # Guía didáctica para interpretar informes y mejorar PCBs
 ├── production/                                          # Paquete listo para subir a JLCPCB (PCB + Economic PCBA)
 │   ├── Desafio_soldadura_con_R0805_NE555CD4017.zip      # Gerbers (.gtl/.gbl/.gts/.gbs/.gtp/.gbp/.gto/.gbo/.gm1) y taladros (.drl)
 │   ├── bom.csv                                          # Lista de materiales agrupada (11 líneas, columna LCSC Part #)
@@ -336,3 +350,23 @@ Desafio soldadura con R0805_NE555+CD4017/
 - Agregar un *pin header* con las 10 salidas del `CD4017` para encadenar o probar múltiples tarjetas de práctica en cascada usando un único bloque oscilador/contador.
 - Reemplazar o complementar `J1` con un conector USB-C (alimentación 5 V) o JST `XH2.54` para energización inmediata sin cables soldados.
 - ~~Reemplazar el potenciómetro THT por resistencias fijas `0805`~~ *(Completado en la versión 100% SMD)*.
+
+---
+
+## 6. Revisión de Diseño Automatizada (`kicad-happy` + `ngspice`)
+
+Este repositorio incluye una revisión completa de diseño ejecutada con [`kicad-happy`](https://github.com/aklofas/kicad-happy) y **`ngspice-42`**, siguiendo las convenciones de almacenamiento del propio plugin:
+
+- **`analysis/` + [`.kicad-happy.json`](.kicad-happy.json):** `kicad-happy` define `analysis/` (indexada por [`analysis/manifest.json`](analysis/manifest.json)) como ubicación estándar de sus salidas JSON. Aquí se fijó `"track_in_git": true` en `.kicad-happy.json` para versionar los resultados junto con el proyecto (por defecto `kicad-happy` ignora los JSON en Git y rastrea solo el manifiesto).
+- **`datasheets/`:** carpeta estándar donde `kicad-happy` busca las hojas de datos PDF para verificación contra fabricante.
+- **`docs/review/`:** `kicad-happy` **no** impone una ruta fija para los informes en Markdown (solo recomienda nombres con el patrón `*review*.md` para detectarlos automáticamente en el cálculo de *Previous Review Delta*), por lo que ambos informes se almacenan en `docs/review/`.
+
+| Recurso | Descripción |
+| :--- | :--- |
+| [**`docs/review/design_review_report.md`**](docs/review/design_review_report.md) | Informe técnico completo: verificación contra datasheets de TI, esquemático, PCB, simulación `ngspice-42`, parásitos, EMC `--spice-enhanced`, Gerbers, DRC/ERC y auditoría JLCPCB/LCSC. |
+| [**`docs/review/guia_pedagogica_revision_pcb.md`**](docs/review/guia_pedagogica_revision_pcb.md) | Guía didáctica para aprender a interpretar informes de revisión y mejorar diseños de PCB y sistemas embebidos (con diagramas Draw.io). |
+| [**`analysis/`**](analysis/) · [`manifest.json`](analysis/manifest.json) | Salidas estructuradas en JSON de la corrida [`2026-12-25_0749`](analysis/2026-12-25_0749/) para trazabilidad y diffs en futuras revisiones. |
+| [**`datasheets/`**](datasheets/) | Hojas de datos oficiales de Texas Instruments (`NE555DR` `SLFS022H` y `CD4017B` `SCHS027C`). |
+
+> [!NOTE]
+> **Veredicto actual:** *Apto con corrección recomendada antes de un nuevo pedido*. La placa es eléctricamente coherente y pasa el DRC actual, pero [`design_review_report.md`](docs/review/design_review_report.md) documenta un hallazgo DFM importante (**distancia cobre a borde `0.000–0.001 mm`**, oculta al DRC por `min_copper_edge_clearance: 0.0` en `.kicad_pro`), además de mejoras recomendadas para `V1.2` (margen lógico `V_OH`/`V_IH` a 5 V, desacoplo de `U2`, `10 nF` en `U1.5`, protección de polaridad y carga del campo `MPN`).
