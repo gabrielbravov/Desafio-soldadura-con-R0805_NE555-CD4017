@@ -33,13 +33,9 @@ Placa de entrenamiento para soldadura superficial (`0805` y `SOIC`) y demostrado
 
 ## 2. Arquitectura del Circuito y Lista de Materiales (BOM)
 
-```mermaid
-flowchart LR
-    PWR["Alimentación 5 VDC<br/>J1 (DNP) + Desacoplo C1 (1 µF)"] --> OSC["Oscilador Astable<br/>U1: NE555DR (SOIC-8)<br/>R1=2.2 kΩ, R2+R103=61 kΩ, C2=1 µF<br/>f ≈ 11.6 Hz"]
-    OSC -->|"Pin 3 (Q) → Pin 14 (CLK)"| CNT["Contador Johnson 10 Salidas<br/>U2: CD4017BM96 (SOIC-16)<br/>Q0–Q9 (/Led_1 a /Led_10)"]
-    CNT -->|"10 canales independientes"| MAT["Matriz de Prueba<br/>10 ramas × (10 × 100 Ω en serie)<br/>Req = 1 kΩ por canal"]
-    MAT --> LEDS["Indicadores Visuales<br/>D1–D10 (LEDs 0805)<br/>Rojo, Amarillo, Verde y Blanco → GND"]
-```
+![Arquitectura del Circuito — Desafío de Soldadura SMD 0805 con NE555 y CD4017](docs/diagrams/arquitectura_circuito.png)
+
+*Fuente editable Draw.io:* [`docs/diagrams/arquitectura_circuito.drawio`](docs/diagrams/arquitectura_circuito.drawio)
 
 ### Descripción Funcional de los Bloques
 
@@ -271,15 +267,9 @@ Para visualizar cómo caen los costos unitarios al aumentar el volumen de produc
 > - **\* Orden real (`N = 2`):** se fabricó el mínimo de `5` PCBs (`` `$4.00 USD` ``, quedando `3` placas desnudas por `` `$2.40 USD` ``). La fila muestra los `` `$18.94 USD` `` de fábrica imputables a las `2` tarjetas ensambladas y su valor nacionalizado prorrateado de la Sección 4.2 (`` `$17.22 USD` ``). Para `N ≥ 5`, la columna *Puesta en Chile DDP / u* proyecta flete escalado por peso (`~45 g`/PCB) + `19 %` de IVA sobre `(Fábrica + Flete)`.
 > - **\*\* Salto de `30 → 50` placas y optimización por panelizado:** al superar `30` tarjetas individuales entra *Standard PCBA* (`` `~$39.73 USD` `` de NRE fijo). Sin embargo, si se **paneliza** el diseño en matriz `2 × 2` (`133.1 × 173.2 mm < 250 × 250 mm`), `13` paneles entregan **`52` placas** permaneciendo dentro de *Economic PCBA* y reduciendo el costo de fábrica a **`` `~$2.38 USD` ``/placa**.
 
-```mermaid
-xychart-beta
-    title "Curva de Economia de Escala: Costo Unitario por PCB Armada (USD)"
-    x-axis "Tamano del lote ensamblado (unidades)" ["2 (Real)", "5", "10", "20", "30", "50*", "100", "1000"]
-    y-axis "Costo por unidad (USD)" 0 --> 18
-    bar [9.47, 5.30, 3.56, 3.12, 2.73, 2.90, 2.29, 1.52]
-    line [17.22, 9.04, 5.88, 4.82, 4.16, 4.19, 3.29, 2.12]
-```
-*(**Barras:** costo unitario en fábrica Ex-Works. **Línea:** costo unitario estimado puesto en Chile con flete + `19 %` IVA DDP).*
+![Curva de Economía de Escala: Costo Unitario por PCB Armada (USD)](docs/diagrams/economia_escala_pcba.png)
+
+*(**Barras:** costo unitario en fábrica Ex-Works. **Línea:** costo unitario estimado puesto en Chile con flete + `19 %` IVA DDP. Fuente editable Draw.io: [`docs/diagrams/economia_escala_pcba.drawio`](docs/diagrams/economia_escala_pcba.drawio)).*
 
 #### Lecturas Clave por Tramo de Escala
 
@@ -304,6 +294,12 @@ Desafio soldadura con R0805_NE555+CD4017/
 ├── fabrication-toolkit-options.json                     # Opciones guardadas de Fabrication Toolkit
 ├── bom/
 │   └── ibom.html                                        # Interactive HTML BOM con columna LCSC para montaje manual
+├── docs/
+│   └── diagrams/                                        # Diagramas Draw.io (.drawio editables + exportaciones PNG)
+│       ├── arquitectura_circuito.drawio
+│       ├── arquitectura_circuito.png
+│       ├── economia_escala_pcba.drawio
+│       └── economia_escala_pcba.png
 ├── production/                                          # Paquete listo para subir a JLCPCB (PCB + Economic PCBA)
 │   ├── Desafio_soldadura_con_R0805_NE555CD4017.zip      # Gerbers (.gtl/.gbl/.gts/.gbs/.gtp/.gbp/.gto/.gbo/.gm1) y taladros (.drl)
 │   ├── bom.csv                                          # Lista de materiales agrupada (11 líneas, columna LCSC Part #)
